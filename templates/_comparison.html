@@ -1,0 +1,82 @@
+{% if comparison %}
+
+        <div class="comparison-results">
+
+            <h3>Comparison Results</h3>
+
+            <div class="charts-grid">
+
+                <div class="recommendation-card">
+                    <img class="tractor-photo" alt="{{ comparison.first["Brand"] }} {{ comparison.first["Model"] }}"
+                         src="{{ url_for('tractor_img', brand=comparison.first['Brand'], model=comparison.first['Model']) }}">
+                    <h3>{{ comparison.first["Brand"] }}</h3>
+                    <h4>{{ comparison.first["Model"] }}</h4>
+
+                    <p>Year: {{ comparison.first["Year"] }}</p>
+                    <p>Horse Power: {{ comparison.first["HP"] }} HP</p>
+                    <p>Condition: {{ comparison.first["Condition"] }}</p>
+                    <p>Working Hours: {{ comparison.first["Hours"] }}</p>
+                    <p>Transmission: {{ comparison.first["Trans"] }}</p>
+                    <p>Location: {{ comparison.first["Location"] }}</p>
+
+                    <div class="recommendation-price">
+                        PKR {{ "{:,.0f}".format(comparison.first["Price (PKR)"]) }}
+                    </div>
+                </div>
+
+
+                <div class="recommendation-card">
+                    <img class="tractor-photo" alt="{{ comparison.second["Brand"] }} {{ comparison.second["Model"] }}"
+                         src="{{ url_for('tractor_img', brand=comparison.second['Brand'], model=comparison.second['Model']) }}">
+                    <h3>{{ comparison.second["Brand"] }}</h3>
+                    <h4>{{ comparison.second["Model"] }}</h4>
+
+                    <p>Year: {{ comparison.second["Year"] }}</p>
+                    <p>Horse Power: {{ comparison.second["HP"] }} HP</p>
+                    <p>Condition: {{ comparison.second["Condition"] }}</p>
+                    <p>Working Hours: {{ comparison.second["Hours"] }}</p>
+                    <p>Transmission: {{ comparison.second["Trans"] }}</p>
+                    <p>Location: {{ comparison.second["Location"] }}</p>
+
+                    <div class="recommendation-price">
+                        PKR {{ "{:,.0f}".format(comparison.second["Price (PKR)"]) }}
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="result-box">
+                <p>PRICE DIFFERENCE</p>
+
+                <h2>
+                    PKR {{
+                        "{:,.0f}".format(
+                            (comparison.first["Price (PKR)"] -
+                             comparison.second["Price (PKR)"]) | abs
+                        )
+                    }}
+                </h2>
+
+                <span>
+                    This comparison is based on the selected dataset records.
+                </span>
+            </div>
+<div class="result-box smart-verdict">
+    <p>SMART PRICE INSIGHT</p>
+
+    {% if comparison.first["Price (PKR)"] < comparison.second["Price (PKR)"] %}
+        <h2>{{ comparison.first["Brand"] }} - {{ comparison.first["Model"] }}</h2>
+        <span>This tractor has the lower listed resale price.</span>
+
+    {% elif comparison.second["Price (PKR)"] < comparison.first["Price (PKR)"] %}
+        <h2>{{ comparison.second["Brand"] }} - {{ comparison.second["Model"] }}</h2>
+        <span>This tractor has the lower listed resale price.</span>
+
+    {% else %}
+        <h2>Same Listed Price</h2>
+        <span>Both tractors have equal listed prices.</span>
+    {% endif %}
+</div>
+        </div>
+
+        {% endif %}

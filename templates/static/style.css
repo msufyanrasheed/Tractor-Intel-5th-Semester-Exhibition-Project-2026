@@ -1,0 +1,852 @@
+/* =========================================
+   TRACTOR INTEL - PREMIUM AGRITECH DESIGN
+========================================= */
+
+:root {
+    --bg: #07130f;
+    --surface: #10231b;
+    --surface-light: #163326;
+    --green: #19d18b;
+    --green-dark: #0b9b65;
+    --gold: #e7bd63;
+    --white: #f5f8f6;
+    --muted: #a6b8ae;
+    --border: rgba(255,255,255,0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 76px;
+    padding: 16px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: rgba(7,19,15,0.96);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar nav a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--green);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 40%, rgba(25,209,139,0.13), transparent 35%),
+        linear-gradient(135deg, #07130f, #10291d);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.13;
+    margin-bottom: 24px;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero-description {
+    max-width: 560px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    color: #06150e;
+    background: var(--green);
+}
+
+.btn-primary:hover {
+    background: #45e9ac;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(25,209,139,0.2);
+}
+
+.btn-secondary {
+    border: 1px solid var(--green);
+    color: var(--green);
+    background: transparent;
+}
+
+.btn-secondary:hover {
+    background: rgba(25,209,139,0.1);
+}
+
+.hero-visual {
+    min-width: 280px;
+    text-align: center;
+}
+
+.tractor-icon {
+    font-size: clamp(110px, 17vw, 190px);
+    filter: drop-shadow(0 15px 25px rgba(25,209,139,0.18));
+}
+
+.visual-caption {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+/* STATISTICS */
+
+.stats-section {
+    padding: 35px 8%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    background: #0b1c14;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.stat-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.stat-card h2 {
+    color: var(--green);
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 85px 8%;
+    scroll-margin-top: 75px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+}
+
+/* MAIN CARDS */
+
+.main-card {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.2);
+}
+
+/* FORMS */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    color: var(--white);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 49px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.13);
+    background: #0a1912;
+    color: var(--white);
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(25,209,139,0.1);
+}
+
+.form-group select option {
+    background: #10231b;
+    color: white;
+}
+
+.form-group input::placeholder {
+    color: #718278;
+}
+
+.predict-button {
+    width: 100%;
+    margin-top: 10px;
+    min-height: 52px;
+}
+
+/* PREDICTION RESULT */
+
+.result-box {
+    margin-top: 30px;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid rgba(25,209,139,0.35);
+    border-radius: 12px;
+    background: linear-gradient(135deg, #102e20, #0b1c14);
+}
+
+.result-box p {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.result-box h2 {
+    color: var(--gold);
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 12px 0;
+}
+
+.result-box span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.error-box {
+    margin-top: 20px;
+    padding: 15px;
+    color: #ffb4b4;
+    background: rgba(255,70,70,0.1);
+    border: 1px solid rgba(255,70,70,0.3);
+    border-radius: 8px;
+}
+
+/* ANALYTICS */
+
+.analytics-section {
+    background: #0a1b13;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.chart-card {
+    padding: 22px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.chart-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(25,209,139,0.4);
+}
+
+.chart-card h3 {
+    color: var(--gold);
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.chart-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    border-radius: 8px;
+    background: white;
+}
+
+/* AI ASSISTANT */
+
+.assistant-section {
+    background:
+        radial-gradient(circle at 50% 20%, rgba(25,209,139,0.07), transparent 45%),
+        var(--bg);
+}
+
+.assistant-card {
+    max-width: 900px;
+}
+
+.assistant-card form {
+    max-width: 600px;
+    margin: auto;
+}
+
+.assistant-card form button {
+    width: 100%;
+    min-height: 50px;
+}
+
+.budget-result {
+    margin-top: 35px;
+    padding: 20px;
+    background: var(--surface-light);
+    border-radius: 10px;
+}
+
+.budget-result h3 {
+    color: var(--green);
+    margin-bottom: 8px;
+}
+
+.budget-result p {
+    color: var(--muted);
+}
+
+.budget-result strong {
+    color: var(--gold);
+}
+
+.recommendation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.recommendation-card {
+    padding: 22px;
+    background: #0a1912;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.recommendation-card:hover {
+    border-color: var(--green);
+    transform: translateY(-4px);
+}
+
+.recommendation-card h3 {
+    color: var(--green);
+    font-size: 20px;
+}
+
+.recommendation-card h4 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.recommendation-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.recommendation-price {
+    color: var(--green);
+    font-weight: bold;
+    font-size: 19px;
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.no-results {
+    margin-top: 20px;
+    color: var(--gold);
+}
+
+/* IMAGE SCANNER */
+
+.scanner-section {
+    padding-top: 25px;
+}
+
+.scanner-card {
+    max-width: 1000px;
+    margin: auto;
+    padding: 55px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #102d20, #10231b);
+    border: 1px solid rgba(25,209,139,0.25);
+    border-radius: 18px;
+}
+
+.scanner-card h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.scanner-card > p:not(.eyebrow) {
+    color: var(--muted);
+}
+
+.coming-soon {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 8px 16px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 40px 8%;
+    text-align: center;
+    background: #050e09;
+    border-top: 1px solid var(--border);
+}
+
+.footer .logo {
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.copyright {
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    margin-top: 22px !important;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .stats-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 65px 5%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-visual {
+        min-width: 0;
+    }
+
+    .form-grid,
+    .charts-grid,
+    .recommendation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-card {
+        padding: 22px 17px;
+    }
+
+    .stats-section {
+        padding: 20px 5%;
+        gap: 8px;
+    }
+
+    .stat-card h2 {
+        font-size: 25px;
+    }
+
+    .stat-card p {
+        font-size: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .scanner-card h2 {
+        font-size: 25px;
+    }
+}
+/* =================================
+   TRACTOR COMPARISON SYSTEM
+================================= */
+
+.comparison-results {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid var(--border);
+}
+
+.comparison-results > h3 {
+    text-align: center;
+    color: var(--green);
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.comparison-results .recommendation-card {
+    background: linear-gradient(145deg, #102d20, #0a1912);
+    padding: 28px;
+    border: 1px solid rgba(25, 209, 139, 0.25);
+}
+
+.comparison-results .recommendation-card h3 {
+    color: var(--green);
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.comparison-results .recommendation-card h4 {
+    color: var(--gold);
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.comparison-results .recommendation-card p {
+    padding: 7px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.comparison-results .result-box {
+    margin-top: 25px;
+}
+/* SMART PRICE INSIGHT */
+
+.smart-verdict {
+    margin-top: 25px;
+    padding: 35px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #103d29, #071c14);
+    border: 2px solid #19d18b;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(25, 209, 139, 0.15);
+}
+
+.smart-verdict p {
+    color: #19d18b;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.smart-verdict h2 {
+    color: #ffd447;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.smart-verdict span {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* FIELD LIMIT HINTS */
+
+.field-hint {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.form-group input:disabled,
+.form-group select:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* IMAGE SCANNER */
+
+.scan-box {
+    max-width: 480px;
+    margin: 28px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.scan-box input[type="file"] {
+    padding: 14px;
+    color: var(--muted);
+    background: #0a1912;
+    border: 1px dashed rgba(25, 209, 139, 0.5);
+    border-radius: 10px;
+}
+
+.scan-box img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #0a1912;
+}
+
+.scan-box button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.scanner-card .error-box {
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.scan-result {
+    max-width: 480px;
+    margin: 28px auto 0;
+    padding: 22px;
+    text-align: left;
+    background: var(--surface-light);
+    border: 1px solid rgba(25, 209, 139, 0.3);
+    border-radius: 12px;
+}
+
+.scan-result h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.scan-result p {
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+.scan-result #scan-details {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.scan-result .btn-secondary {
+    margin-top: 6px;
+}
+
+
+/* TRACTOR PICTURES */
+
+.tractor-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    background: #0a1912;
+}
+
+.result-box .result-photo {
+    max-width: 340px;
+    margin: 0 auto 20px;
+}
+
+
+/* SCANNER: PRICE FORM */
+
+.scan-result {
+    max-width: 720px;
+}
+
+.scan-result .scan-match {
+    max-width: 360px;
+    margin: 0 0 14px;
+}
+
+.scan-result .form-grid {
+    margin-top: 8px;
+}
+
+.scan-result .form-group {
+    margin-bottom: 8px;
+}
+
+.scan-result form .predict-button {
+    margin-top: 14px;
+}
+
+.scan-result .result-box {
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .scan-result .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* BRAND + UNIVERSITY LOGO */
+
+.brand-wrap {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.uni-logo {
+    height: 44px;
+    width: auto;
+    border-radius: 6px;
+    background: #fff;
+    padding: 2px;
+}
+
+@media (max-width: 600px) {
+    .uni-logo { height: 34px; }
+}

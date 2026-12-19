@@ -1,0 +1,46 @@
+{% if budget is not none %}
+
+        <div class="budget-result">
+            <h3>Recommendations for Your Budget</h3>
+            <p>
+                Your Budget:
+                <strong>PKR {{ "{:,.0f}".format(budget) }}</strong>
+            </p>
+        </div>
+
+        {% if recommendations %}
+
+        <div class="recommendation-grid">
+
+            {% for tractor in recommendations %}
+
+            <div class="recommendation-card">
+                <img class="tractor-photo" alt="{{ tractor['Brand'] }} {{ tractor['Model'] }}"
+                     src="{{ url_for('tractor_img', brand=tractor['Brand'], model=tractor['Model']) }}">
+                <h3>{{ tractor["Brand"] }}</h3>
+                <h4>{{ tractor["Model"] }}</h4>
+
+                <p>Year: {{ tractor["Year"] }}</p>
+                <p>Horse Power: {{ tractor["HP"] }} HP</p>
+                <p>Condition: {{ tractor["Condition"] }}</p>
+                <p>Working Hours: {{ tractor["Hours"] }}</p>
+                <p>Location: {{ tractor["Location"] }}</p>
+
+                <div class="recommendation-price">
+                    PKR {{ "{:,.0f}".format(tractor["Price (PKR)"]) }}
+                </div>
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        {% else %}
+
+        <p class="no-results">
+            No tractors found within this budget.
+            Please try a higher budget.
+        </p>
+
+        {% endif %}
+        {% endif %}

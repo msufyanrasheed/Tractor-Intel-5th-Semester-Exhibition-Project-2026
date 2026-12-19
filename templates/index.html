@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Powered Intelligent Tractor Resale Price Prediction and Marketing Analysis</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="brand-wrap"><img class="uni-logo" src="{{ url_for('static', filename='university_logo.jpg') }}" alt="University of Narowal, Department of Computer Science"><div class="logo">🚜 TRACTOR<span>INTEL</span></div></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#predictor">AI Predictor</a>
+        <a href="#analytics">Analytics</a>
+        <a href="#comparison">Compare</a>
+        <a href="#assistant">AI Assistant</a>
+        <a href="#image-scanner">Image Scan</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">NEXT GENERATION AGRICULTURAL INTELLIGENCE</p>
+
+        <h1>Smart Tractor<br><span>Resale Prediction</span></h1>
+
+        <p class="hero-description">
+            Discover tractor resale prices using Machine Learning.
+            Explore market trends and make intelligent buying decisions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#predictor" class="btn-primary">Predict Tractor Price →</a>
+            <a href="#analytics" class="btn-secondary">Explore Analytics</a>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="tractor-icon">🚜</div>
+        <div class="visual-caption">AI POWERED INTELLIGENT TRACTOR RESALE PRICE PREDICTION AND MARKETING ANALYSIS</div>
+    </div>
+</section>
+
+
+<!-- STATISTICS -->
+<section class="stats-section">
+    <div class="stat-card">
+        <h2>1,248</h2>
+        <p>Tractor Records</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>5</h2>
+        <p>Major Brands</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>20</h2>
+        <p>Tractor Models</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>{{ r2_percent }}</h2>
+        <p>Model R² Score</p>
+    </div>
+</section>
+
+
+<!-- AI PREDICTOR -->
+<section class="section" id="predictor">
+    <div class="section-heading">
+        <p class="eyebrow">MACHINE LEARNING TECHNOLOGY</p>
+        <h2>AI Tractor Price Predictor</h2>
+        <p>Enter tractor details to get an estimated resale price.</p>
+    </div>
+
+    <div class="main-card">
+        <form id="predictor-form" action="/" method="POST">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Tractor Brand</label>
+                    <select name="brand" required>
+                        <option value="">Select Brand</option>
+                        {% for brand in brands %}
+                        <option value="{{ brand }}">{{ brand }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Tractor Model</label>
+                    <select name="model" required disabled>
+                        <option value="">Select Brand First</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Manufacturing Year</label>
+                    <input type="number" name="year" disabled
+                           placeholder="Select Model First" required>
+                    <small class="field-hint" id="year-hint"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Horse Power (HP)</label>
+                    <select name="hp" required>
+                        <option value="">Select Horse Power</option>
+                        {% for hp_value in hp_values %}
+                        <option value="{{ hp_value }}">{{ hp_value }} HP</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Working Hours</label>
+                    <input type="number" name="hours" disabled
+                           placeholder="Select Model First" required>
+                    <small class="field-hint" id="hours-hint"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Tractor Condition</label>
+                    <select name="condition" required>
+                        <option value="">Select Condition</option>
+                        {% for condition in conditions %}
+                        <option value="{{ condition }}">{{ condition }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Transmission</label>
+                    <select name="trans" required>
+                        <option value="">Select Transmission</option>
+                        {% for transmission in transmissions %}
+                        <option value="{{ transmission }}">{{ transmission }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Location</label>
+                    <select name="location" required>
+                        <option value="">Select Location</option>
+                        {% for location in locations %}
+                        <option value="{{ location }}">{{ location }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn-primary predict-button">
+                Predict My Tractor Price →
+            </button>
+        </form>
+
+        <div class="result-box" id="ajax-result" style="display:none">
+            <img class="tractor-photo result-photo" id="ajax-result-img" alt="Selected tractor">
+            <p>YOUR ESTIMATED TRACTOR RESALE PRICE</p>
+            <h2></h2>
+            <span>AI Generated Price Estimate</span>
+        </div>
+        <div class="error-box" id="ajax-error" style="display:none"></div>
+
+        {% if prediction is not none %}
+        <div class="result-box">
+            <p>YOUR ESTIMATED TRACTOR RESALE PRICE</p>
+            <h2>PKR {{ "{:,.0f}".format(prediction) }}</h2>
+            <span>AI Generated Price Estimate</span>
+        </div>
+        {% endif %}
+
+        {% if error %}
+        <div class="error-box">{{ error }}</div>
+        {% endif %}
+    </div>
+</section>
+
+
+<!-- ANALYTICS -->
+<section class="section analytics-section" id="analytics">
+    <div class="section-heading">
+        <p class="eyebrow">DATA DRIVEN INSIGHTS</p>
+        <h2>Market Analytics Dashboard</h2>
+        <p>Explore tractor brands, prices, conditions and market trends.</p>
+    </div>
+
+    <div class="charts-grid">
+
+        <div class="chart-card">
+            <h3>Tractor Count by Brand</h3>
+            <img src="{{ url_for('charts', filename='brand_count.png') }}"
+                 alt="Tractor count by brand">
+        </div>
+
+        <div class="chart-card">
+            <h3>Average Price by Brand</h3>
+            <img src="{{ url_for('charts', filename='brand_average_price.png') }}"
+                 alt="Average price by brand">
+        </div>
+
+        <div class="chart-card">
+            <h3>Price by Tractor Condition</h3>
+            <img src="{{ url_for('charts', filename='condition_price.png') }}"
+                 alt="Price by condition">
+        </div>
+
+        <div class="chart-card">
+            <h3>Yearly Price Trend</h3>
+            <img src="{{ url_for('charts', filename='year_price_trend.png') }}"
+                 alt="Yearly price trend">
+        </div>
+
+    </div>
+</section>
+
+
+<!-- TRACTOR COMPARISON -->
+<section class="section" id="comparison">
+
+    <div class="section-heading">
+        <p class="eyebrow">SMART BUYING DECISION</p>
+        <h2>Tractor Comparison System</h2>
+        <p>Select two tractors and compare their specifications and prices.</p>
+    </div>
+
+    <div class="main-card">
+
+        <form action="/compare" method="POST" id="compare-form">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Select First Tractor</label>
+
+                    <select name="tractor1" required>
+                        <option value="">Choose First Tractor</option>
+
+                        {% for item in compare_options %}
+                        <option value="{{ item.id }}">{{ item.label }}</option>
+                        {% endfor %}
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Second Tractor</label>
+
+                    <select name="tractor2" required>
+                        <option value="">Choose Second Tractor</option>
+
+                        {% for item in compare_options %}
+                        <option value="{{ item.id }}">{{ item.label }}</option>
+                        {% endfor %}
+
+                    </select>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn-primary predict-button">
+                Compare Tractors →
+            </button>
+
+        </form>
+
+
+        <div id="compare-output">
+            {% include "_comparison.html" %}
+        </div>
+
+        <div class="error-box" id="compare-error" style="display:none"></div>
+
+        {% if error %}
+        <div class="error-box">{{ error }}</div>
+        {% endif %}
+
+    </div>
+</section>
+
+
+<!-- AI BUDGET ASSISTANT -->
+<section class="section assistant-section" id="assistant">
+
+    <div class="section-heading">
+        <p class="eyebrow">SMART BUYING ASSISTANT</p>
+        <h2>Find Tractors Within Your Budget</h2>
+        <p>Enter your budget to discover suitable tractors.</p>
+    </div>
+
+    <div class="main-card assistant-card">
+
+        <form id="recommend-form" action="/recommend" method="POST">
+
+            <div class="form-group">
+                <label>Your Budget (PKR)</label>
+                <input type="number" name="budget" min="1"
+                       placeholder="e.g. 1500000" required>
+            </div>
+
+            <button type="submit" class="btn-primary">
+                Find Suitable Tractors →
+            </button>
+
+        </form>
+
+
+        <div id="budget-output">
+            {% include "_recommendations.html" %}
+        </div>
+
+        <div class="error-box" id="budget-error" style="display:none"></div>
+
+        {% if error %}
+        <div class="error-box">{{ error }}</div>
+        {% endif %}
+
+    </div>
+</section>
+
+
+<!-- AI TRACTOR IMAGE SCANNER -->
+<section class="section scanner-section" id="image-scanner">
+
+    <div class="scanner-card">
+        <p class="eyebrow">AI IMAGE SCANNER</p>
+        <h2>Scan Your Tractor Photo</h2>
+        <p>
+            Upload a tractor photo. The scanner recognises the brand and model,
+            fills them into the price predictor, and then asks for the horse power,
+            year, working hours and condition to estimate the price.
+        </p>
+
+        <div class="scan-box">
+            <input type="file" id="tractor-image" accept="image/jpeg,image/png,image/webp">
+            <img id="image-preview" alt="Selected tractor photo" style="display:none">
+            <button type="button" id="scan-button" class="btn-primary" disabled>Scan Tractor</button>
+        </div>
+
+        <div class="error-box" id="scan-error" style="display:none"></div>
+
+        <div class="scan-result" id="scan-result" style="display:none">
+            <h3>Tractor recognised</h3>
+            <img id="scan-match-img" class="tractor-photo scan-match" alt="Recognised tractor">
+            <p id="scan-details"></p>
+            <p id="scan-notes"></p>
+            <p>Now enter the remaining details to get the price.</p>
+
+            <form id="scan-form" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Horse Power (HP)</label>
+                        <select name="hp" required>
+                            <option value="">Select Horse Power</option>
+                            {% for hp_value in hp_values %}
+                            <option value="{{ hp_value }}">{{ hp_value }} HP</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Manufacturing Year</label>
+                        <input type="number" name="year" required>
+                        <small class="field-hint" id="scan-year-hint"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Working Hours</label>
+                        <input type="number" name="hours" required>
+                        <small class="field-hint" id="scan-hours-hint"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Tractor Condition</label>
+                        <select name="condition" required>
+                            <option value="">Select Condition</option>
+                            {% for c in conditions %}<option value="{{ c }}">{{ c }}</option>{% endfor %}
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Transmission</label>
+                        <select name="trans" required>
+                            <option value="">Select Transmission</option>
+                            {% for t in transmissions %}<option value="{{ t }}">{{ t }}</option>{% endfor %}
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Location</label>
+                        <select name="location" required>
+                            <option value="">Select City</option>
+                            {% for l in locations %}<option value="{{ l }}">{{ l }}</option>{% endfor %}
+                        </select>
+                    </div>
+                </div>
+
+                <div class="error-box" id="scan-form-error" style="display:none"></div>
+                <button type="submit" class="btn-primary predict-button">Predict Price</button>
+            </form>
+
+            <div class="result-box" id="scan-price" style="display:none">
+                <p>YOUR ESTIMATED TRACTOR RESALE PRICE</p>
+                <h2></h2>
+                <span>AI Generated Price Estimate</span>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="logo">🚜 TRACTOR<span>INTEL</span></div>
+
+    <p>
+        AI Powered Intelligent Tractor Resale Price Prediction
+        and Marketing Analysis
+    </p>
+
+    <p class="copyright">
+        © 2026 TractorIntel. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script id="tractor-meta" type="application/json">{{ meta|tojson }}</script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
