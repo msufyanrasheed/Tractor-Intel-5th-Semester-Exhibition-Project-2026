@@ -1,0 +1,36 @@
+{
+  "name": "Multiple Linear Regression",
+  "features": [
+    "Year",
+    "HP",
+    "Hours",
+    "Brand",
+    "Model",
+    "Condition",
+    "Trans",
+    "Location"
+  ],
+  "train_rows": 998,
+  "test_rows": 250,
+  "min_price": 350000,
+  "mae": 143916.84737990279,
+  "rmse": 197852.77353695492,
+  "r2": 0.9196361502175223,
+  "comparison": {
+    "Linear Regression": {
+      "mae": 143916.84737990279,
+      "rmse": 197852.77353695492,
+      "r2": 0.9196361502175223
+    },
+    "Decision Tree": {
+      "mae": 157450.256,
+      "rmse": 225035.23679850672,
+      "r2": 0.896037311625373
+    },
+    "Random Forest": {
+      "mae": 117389.34792000001,
+      "rmse": 159761.49845960384,
+      "r2": 0.947601277551317
+    }
+  }
+}

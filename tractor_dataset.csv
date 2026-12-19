@@ -1,0 +1,1249 @@
+﻿ID,Brand,Model,Year,Age,HP,Hours,Condition,Trans,Location,Price (PKR)
+TR-1000,Fiat,Fiat 480,2002,24,65,6733,Excellent,Power Shuttle,Rahim Yar Khan,404061
+TR-1001,Ford,Ford 6610,2021,5,85,1781,Good,Manual,Rawalpindi,1769158
+TR-1002,New Holland,NH 640,2008,18,45,5904,Poor,Manual,Faisalabad,350000
+TR-1003,Ford,Ford 4610,2022,4,55,1717,Good,Manual,Lahore,1248337
+TR-1004,Ford,Ford 4610,2020,6,55,3333,Good,Manual,Sukkur,1070189
+TR-1005,John Deere,5403,2019,7,50,1926,Good,Manual,Multan,534314
+TR-1006,New Holland,NH 55-56,2012,14,110,3579,Good,Manual,Sukkur,1818527
+TR-1007,New Holland,NH 480S,2016,10,65,2106,Good,Manual,Faisalabad,1107570
+TR-1008,New Holland,NH 70-56,2014,12,65,3522,Fair,Power Shuttle,Lahore,765559
+TR-1009,Ford,Ford 6610,2024,2,65,847,Good,Synchromesh,Lahore,1523100
+TR-1010,Fiat,Fiat 780,2014,12,110,4056,Good,Manual,Lahore,2078750
+TR-1011,New Holland,NH 480S,2015,11,85,4966,Excellent,Manual,Sargodha,2142307
+TR-1012,Ford,Ford 3610,2006,20,95,7989,Poor,Manual,Faisalabad,606644
+TR-1013,John Deere,5050D,2013,13,95,5266,Excellent,Manual,Peshawar,2107684
+TR-1014,Fiat,Fiat 640,2008,18,50,6790,Excellent,Power Shuttle,Multan,554821
+TR-1015,John Deere,5050D,2011,15,65,3771,Good,Manual,Multan,998665
+TR-1016,Fiat,Fiat 780,2018,8,85,2823,Good,Manual,Lahore,1840745
+TR-1017,Ford,Ford 3610,2015,11,55,4879,Good,Power Shuttle,Faisalabad,946482
+TR-1018,Massey Ferguson,MF 385,1997,29,45,9683,Good,Manual,Sargodha,350000
+TR-1019,Fiat,Fiat 640,2020,6,85,1953,Fair,Manual,Lahore,1328385
+TR-1020,John Deere,5303,2024,2,110,2012,Excellent,Manual,Rahim Yar Khan,2789541
+TR-1021,Ford,Ford 6610,2017,9,95,3310,Fair,Manual,Peshawar,1492767
+TR-1022,Fiat,Fiat 480,2001,25,95,5877,Good,Manual,Sukkur,1045215
+TR-1023,Massey Ferguson,MF 240,2011,15,55,4227,Good,Power Shuttle,Multan,810836
+TR-1024,Massey Ferguson,MF 350,2006,20,55,8554,Good,Power Shuttle,Sukkur,350000
+TR-1025,New Holland,NH 640,2003,23,110,10579,Good,Manual,Rawalpindi,1401754
+TR-1026,New Holland,NH 70-56,2009,17,45,5551,Fair,Synchromesh,Lahore,350000
+TR-1027,John Deere,5050D,2012,14,55,3940,Good,Manual,Rahim Yar Khan,984223
+TR-1028,Fiat,Fiat 640,2015,11,50,3195,Good,Power Shuttle,Multan,703762
+TR-1029,Fiat,Fiat 480,2007,19,45,7163,Good,Manual,Sukkur,350000
+TR-1030,New Holland,NH 70-56,2024,2,55,1355,Poor,Power Shuttle,Peshawar,769968
+TR-1031,Fiat,Fiat 780,2015,11,75,2248,Good,Synchromesh,Sargodha,1630813
+TR-1032,Fiat,Fiat 780,2024,2,85,1428,Fair,Manual,Faisalabad,1564102
+TR-1033,Massey Ferguson,MF 260,2002,24,55,6014,Good,Synchromesh,Multan,350000
+TR-1034,New Holland,NH 480S,2008,18,50,7121,Excellent,Power Shuttle,Peshawar,613384
+TR-1035,Ford,Ford 3610,2002,24,65,9743,Excellent,Power Shuttle,Sukkur,350000
+TR-1036,New Holland,NH 640,2008,18,55,5224,Good,Manual,Faisalabad,390878
+TR-1037,Ford,Ford 6610,2001,25,95,5745,Excellent,Power Shuttle,Sukkur,1587585
+TR-1038,Massey Ferguson,MF 260,2017,9,95,2980,Excellent,Power Shuttle,Faisalabad,2184485
+TR-1039,John Deere,5050D,2006,20,95,5109,Fair,Manual,Sargodha,1168447
+TR-1040,Fiat,Fiat 780,2005,21,65,4225,Fair,Synchromesh,Sargodha,402282
+TR-1041,Massey Ferguson,MF 260,2016,10,95,3148,Fair,Manual,Lahore,1448757
+TR-1042,Fiat,Fiat 480,2016,10,75,3255,Excellent,Manual,Lahore,1549284
+TR-1043,John Deere,5105,2005,21,55,5108,Excellent,Manual,Multan,538656
+TR-1044,John Deere,5075E,2019,7,110,3063,Excellent,Manual,Sargodha,2903150
+TR-1045,Massey Ferguson,MF 240,2016,10,95,4235,Fair,Manual,Rahim Yar Khan,1501043
+TR-1046,John Deere,5303,2022,4,45,1161,Fair,Manual,Sukkur,1042967
+TR-1047,Ford,Ford 4610,2023,3,110,1005,Good,Synchromesh,Sukkur,2860879
+TR-1048,John Deere,5303,2007,19,65,6547,Excellent,Manual,Sukkur,449530
+TR-1049,Fiat,Fiat 780,2012,14,75,3460,Good,Manual,Multan,1126588
+TR-1050,Fiat,Fiat 480,1996,30,45,9992,Good,Manual,Sukkur,350000
+TR-1051,Fiat,Fiat 640,2023,3,45,1310,Good,Manual,Rawalpindi,884161
+TR-1052,Fiat,Fiat 780,2015,11,45,3004,Good,Synchromesh,Faisalabad,898101
+TR-1053,Ford,Ford 4610,2009,17,45,4133,Fair,Manual,Sukkur,350000
+TR-1054,New Holland,NH 70-56,2014,12,110,4868,Excellent,Power Shuttle,Peshawar,2522256
+TR-1055,Massey Ferguson,MF 375,2021,5,110,2975,Excellent,Manual,Faisalabad,3131892
+TR-1056,Fiat,Fiat 640,2012,14,55,4330,Poor,Manual,Lahore,399911
+TR-1057,John Deere,5303,2025,1,95,999,Excellent,Manual,Sukkur,2867050
+TR-1058,Fiat,Fiat 640,2009,17,85,4422,Excellent,Manual,Peshawar,1835894
+TR-1059,John Deere,5050D,2013,13,55,3324,Excellent,Manual,Rahim Yar Khan,1024752
+TR-1060,John Deere,5303,2017,9,55,4924,Excellent,Manual,Peshawar,1100843
+TR-1061,Fiat,Fiat 480,2018,8,75,3121,Good,Manual,Sargodha,1719214
+TR-1062,Ford,Ford 4610,2006,20,75,6120,Fair,Power Shuttle,Sargodha,811762
+TR-1063,John Deere,5303,2007,19,95,8037,Good,Manual,Lahore,1289413
+TR-1064,John Deere,5075E,2016,10,85,2421,Good,Manual,Rawalpindi,1935696
+TR-1065,Fiat,Fiat 780,2005,21,75,7347,Good,Manual,Multan,916149
+TR-1066,John Deere,5105,1999,27,95,11367,Good,Manual,Multan,957443
+TR-1067,John Deere,5403,2023,3,95,1278,Fair,Power Shuttle,Rahim Yar Khan,1534165
+TR-1068,Fiat,Fiat 780,1995,31,110,11305,Fair,Manual,Lahore,783030
+TR-1069,Fiat,Fiat 780,2018,8,50,2719,Excellent,Manual,Lahore,1325082
+TR-1070,Massey Ferguson,MF 240,1997,29,110,9023,Fair,Synchromesh,Rawalpindi,1256483
+TR-1071,Ford,Ford 3610,2025,1,85,1246,Good,Manual,Sukkur,2074102
+TR-1072,Ford,Ford 4610,2016,10,75,3439,Poor,Manual,Multan,664727
+TR-1073,John Deere,5050D,2013,13,85,3436,Good,Manual,Sukkur,1325413
+TR-1074,Ford,Ford 3610,2017,9,55,3189,Poor,Manual,Lahore,407159
+TR-1075,John Deere,5105,2023,3,55,1716,Fair,Power Shuttle,Sukkur,772194
+TR-1076,Massey Ferguson,MF 240,2024,2,85,910,Excellent,Power Shuttle,Sargodha,2790444
+TR-1077,Fiat,Fiat 480,2001,25,50,6864,Good,Synchromesh,Rahim Yar Khan,350000
+TR-1078,Fiat,Fiat 640,2006,20,50,7417,Poor,Manual,Multan,350000
+TR-1079,Fiat,Fiat 640,2009,17,110,3935,Fair,Manual,Rawalpindi,1539731
+TR-1080,Ford,Ford 4610,2019,7,85,3372,Excellent,Power Shuttle,Rahim Yar Khan,1880040
+TR-1081,Massey Ferguson,MF 375,1999,27,75,6879,Fair,Manual,Faisalabad,443623
+TR-1082,Ford,Ford 4610,2009,17,110,4441,Good,Manual,Sargodha,2164280
+TR-1083,Ford,Ford 4610,2002,24,65,9060,Excellent,Manual,Rawalpindi,685089
+TR-1084,Massey Ferguson,MF 375,2004,22,50,5525,Good,Manual,Peshawar,350000
+TR-1085,Massey Ferguson,MF 350,2020,6,45,1557,Excellent,Manual,Rahim Yar Khan,963021
+TR-1086,Massey Ferguson,MF 350,2010,16,110,5618,Fair,Power Shuttle,Lahore,1708020
+TR-1087,Massey Ferguson,MF 260,2002,24,55,5452,Good,Power Shuttle,Faisalabad,350000
+TR-1088,Fiat,Fiat 780,1995,31,110,8796,Fair,Manual,Rawalpindi,1026917
+TR-1089,New Holland,NH 55-56,2006,20,85,6754,Excellent,Manual,Lahore,1327654
+TR-1090,New Holland,NH 55-56,1999,27,45,9892,Good,Manual,Sargodha,350000
+TR-1091,Massey Ferguson,MF 385,1997,29,85,11495,Excellent,Power Shuttle,Peshawar,828975
+TR-1092,New Holland,NH 480S,1995,31,95,13827,Excellent,Manual,Faisalabad,829656
+TR-1093,New Holland,NH 640,1998,28,55,10208,Excellent,Power Shuttle,Multan,350000
+TR-1094,Massey Ferguson,MF 240,2002,24,55,7633,Excellent,Manual,Peshawar,350000
+TR-1095,New Holland,NH 480S,1997,29,50,8404,Good,Manual,Lahore,350000
+TR-1096,Ford,Ford 4610,2004,22,110,6342,Good,Manual,Rahim Yar Khan,1636654
+TR-1097,John Deere,5075E,1996,30,50,6911,Good,Power Shuttle,Sukkur,350000
+TR-1098,John Deere,5403,2005,21,45,4895,Good,Manual,Rawalpindi,350000
+TR-1099,Massey Ferguson,MF 240,2019,7,110,2488,Fair,Manual,Faisalabad,1834770
+TR-1100,Fiat,Fiat 780,2004,22,95,4302,Fair,Manual,Lahore,1091401
+TR-1101,Massey Ferguson,MF 240,2015,11,85,3418,Good,Power Shuttle,Multan,1785371
+TR-1102,Fiat,Fiat 640,2008,18,95,4572,Good,Power Shuttle,Sukkur,1494782
+TR-1103,John Deere,5050D,2001,25,55,7740,Excellent,Manual,Rawalpindi,350000
+TR-1104,Massey Ferguson,MF 385,2021,5,45,2388,Poor,Power Shuttle,Rawalpindi,434368
+TR-1105,Ford,Ford 3610,2021,5,65,2270,Excellent,Manual,Lahore,1598987
+TR-1106,New Holland,NH 480S,1996,30,45,10709,Good,Manual,Multan,350000
+TR-1107,Fiat,Fiat 640,2003,23,75,8670,Good,Manual,Sargodha,865569
+TR-1108,New Holland,NH 480S,2010,16,45,3321,Good,Manual,Sukkur,500381
+TR-1109,New Holland,NH 55-56,2007,19,95,7159,Excellent,Power Shuttle,Sargodha,1863594
+TR-1110,Massey Ferguson,MF 350,2003,23,75,6997,Fair,Power Shuttle,Faisalabad,640443
+TR-1111,New Holland,NH 640,2014,12,75,3882,Excellent,Manual,Lahore,1604341
+TR-1112,Ford,Ford 4610,1998,28,110,7339,Good,Manual,Sukkur,1416627
+TR-1113,New Holland,NH 640,2016,10,110,2784,Excellent,Power Shuttle,Faisalabad,2634848
+TR-1114,Massey Ferguson,MF 385,2004,22,75,5582,Excellent,Synchromesh,Peshawar,976589
+TR-1115,Ford,Ford 4610,2020,6,65,1816,Fair,Manual,Sargodha,1088079
+TR-1116,John Deere,5075E,2020,6,110,3582,Excellent,Synchromesh,Peshawar,3025494
+TR-1117,New Holland,NH 480S,2016,10,45,4675,Fair,Manual,Peshawar,495930
+TR-1118,Massey Ferguson,MF 240,2006,20,95,6334,Good,Manual,Sukkur,1695764
+TR-1119,John Deere,5075E,2011,15,45,4243,Excellent,Power Shuttle,Rawalpindi,350000
+TR-1120,John Deere,5050D,2008,18,65,2841,Poor,Manual,Faisalabad,531333
+TR-1121,Fiat,Fiat 780,2008,18,55,7471,Excellent,Manual,Peshawar,536098
+TR-1122,Ford,Ford 3610,2019,7,50,2874,Fair,Manual,Multan,713769
+TR-1123,New Holland,NH 480S,1996,30,95,12236,Excellent,Power Shuttle,Rahim Yar Khan,863488
+TR-1124,Massey Ferguson,MF 385,2015,11,110,4310,Fair,Power Shuttle,Sargodha,1874601
+TR-1125,Fiat,Fiat 780,2019,7,95,2071,Excellent,Manual,Sargodha,2552233
+TR-1126,Ford,Ford 4610,2014,12,45,4140,Good,Manual,Multan,647945
+TR-1127,Fiat,Fiat 480,2005,21,50,5012,Fair,Manual,Sukkur,350000
+TR-1128,Ford,Ford 3610,2010,16,85,4233,Fair,Manual,Sukkur,1034216
+TR-1129,Ford,Ford 3610,2013,13,85,5866,Fair,Manual,Sukkur,1153620
+TR-1130,New Holland,NH 55-56,2025,1,110,976,Fair,Power Shuttle,Faisalabad,2204303
+TR-1131,Ford,Ford 4610,2017,9,65,3391,Fair,Manual,Lahore,694638
+TR-1132,Fiat,Fiat 780,2000,26,85,10385,Excellent,Manual,Peshawar,1116197
+TR-1133,Ford,Ford 6610,2018,8,95,3692,Good,Manual,Rawalpindi,2323548
+TR-1134,New Holland,NH 640,2013,13,85,4505,Good,Manual,Rahim Yar Khan,1544475
+TR-1135,New Holland,NH 70-56,1999,27,55,5215,Good,Synchromesh,Lahore,350000
+TR-1136,Fiat,Fiat 780,2020,6,55,2458,Good,Manual,Lahore,1043944
+TR-1137,John Deere,5075E,1998,28,110,10746,Good,Manual,Multan,1434941
+TR-1138,John Deere,5105,2009,17,55,6331,Excellent,Manual,Faisalabad,571550
+TR-1139,Ford,Ford 3610,2023,3,85,1429,Good,Manual,Sargodha,2098866
+TR-1140,Massey Ferguson,MF 385,1998,28,65,6474,Excellent,Manual,Sargodha,350000
+TR-1141,Ford,Ford 6610,2014,12,75,2914,Good,Manual,Multan,1548417
+TR-1142,Fiat,Fiat 480,2004,22,75,5778,Good,Manual,Faisalabad,1051319
+TR-1143,Fiat,Fiat 780,2018,8,110,2322,Fair,Manual,Multan,1844515
+TR-1144,Fiat,Fiat 640,2016,10,50,4553,Fair,Manual,Sargodha,575641
+TR-1145,Fiat,Fiat 480,1997,29,75,6840,Good,Manual,Lahore,464044
+TR-1146,Fiat,Fiat 780,2020,6,75,3128,Excellent,Synchromesh,Rawalpindi,1868082
+TR-1147,New Holland,NH 480S,1999,27,55,9833,Good,Manual,Peshawar,350000
+TR-1148,John Deere,5105,2000,26,55,7735,Excellent,Manual,Sukkur,350000
+TR-1149,Fiat,Fiat 780,2015,11,85,4238,Good,Manual,Faisalabad,1753893
+TR-1150,Massey Ferguson,MF 260,2016,10,110,1903,Good,Manual,Peshawar,2434923
+TR-1151,Massey Ferguson,MF 240,2002,24,50,6360,Excellent,Power Shuttle,Rahim Yar Khan,350000
+TR-1152,Massey Ferguson,MF 260,2001,25,110,10055,Good,Manual,Rahim Yar Khan,1463768
+TR-1153,Massey Ferguson,MF 240,2015,11,45,2136,Poor,Power Shuttle,Lahore,529057
+TR-1154,New Holland,NH 480S,2004,22,95,8094,Poor,Manual,Multan,756131
+TR-1155,Massey Ferguson,MF 260,2000,26,50,4882,Good,Manual,Multan,350000
+TR-1156,Fiat,Fiat 780,2008,18,50,4953,Excellent,Power Shuttle,Sargodha,350000
+TR-1157,Ford,Ford 4610,1998,28,65,7124,Excellent,Manual,Lahore,350000
+TR-1158,Massey Ferguson,MF 350,2022,4,110,1538,Good,Manual,Sargodha,2523556
+TR-1159,New Holland,NH 480S,2019,7,85,2306,Fair,Manual,Sargodha,1412469
+TR-1160,New Holland,NH 640,2007,19,65,5790,Excellent,Power Shuttle,Rahim Yar Khan,581190
+TR-1161,Massey Ferguson,MF 240,2014,12,50,4888,Fair,Manual,Sargodha,593809
+TR-1162,Ford,Ford 3610,2011,15,50,6715,Excellent,Power Shuttle,Peshawar,754279
+TR-1163,Massey Ferguson,MF 375,2017,9,50,3087,Poor,Manual,Sukkur,412269
+TR-1164,New Holland,NH 70-56,2001,25,75,5372,Good,Power Shuttle,Sargodha,497318
+TR-1165,John Deere,5105,1998,28,110,6047,Fair,Manual,Rahim Yar Khan,1027163
+TR-1166,Fiat,Fiat 480,2023,3,95,1174,Good,Power Shuttle,Sukkur,2296714
+TR-1167,New Holland,NH 480S,2008,18,95,5317,Good,Manual,Multan,1395754
+TR-1168,Massey Ferguson,MF 375,1997,29,65,8464,Excellent,Synchromesh,Faisalabad,350000
+TR-1169,Fiat,Fiat 640,2018,8,50,2311,Excellent,Manual,Rawalpindi,833179
+TR-1170,Massey Ferguson,MF 375,1999,27,95,8306,Fair,Manual,Sargodha,1065842
+TR-1171,Massey Ferguson,MF 260,2010,16,55,6656,Fair,Manual,Peshawar,452911
+TR-1172,John Deere,5105,2020,6,110,2913,Fair,Manual,Sukkur,2087009
+TR-1173,Fiat,Fiat 640,2017,9,95,3702,Good,Manual,Faisalabad,1988445
+TR-1174,Fiat,Fiat 480,2014,12,85,2820,Fair,Synchromesh,Rahim Yar Khan,1229134
+TR-1175,John Deere,5303,1998,28,110,6581,Excellent,Synchromesh,Faisalabad,1652682
+TR-1176,New Holland,NH 70-56,2018,8,85,3242,Good,Manual,Rawalpindi,1607583
+TR-1177,Massey Ferguson,MF 375,2024,2,95,1362,Good,Synchromesh,Peshawar,2197000
+TR-1178,Ford,Ford 4610,2018,8,55,2953,Good,Manual,Faisalabad,819534
+TR-1179,Massey Ferguson,MF 350,1996,30,85,11095,Good,Manual,Peshawar,441045
+TR-1180,Massey Ferguson,MF 350,2024,2,75,1311,Excellent,Power Shuttle,Sukkur,2493949
+TR-1181,New Holland,NH 55-56,2012,14,95,4274,Good,Manual,Faisalabad,1722726
+TR-1182,Massey Ferguson,MF 240,2013,13,75,2273,Fair,Synchromesh,Peshawar,1180610
+TR-1183,John Deere,5050D,2025,1,95,692,Good,Manual,Faisalabad,2200510
+TR-1184,John Deere,5403,2022,4,45,2093,Excellent,Manual,Faisalabad,871037
+TR-1185,Fiat,Fiat 640,2022,4,45,1418,Excellent,Manual,Lahore,932475
+TR-1186,Ford,Ford 3610,2013,13,45,3419,Excellent,Manual,Sargodha,510485
+TR-1187,Massey Ferguson,MF 260,2011,15,85,4955,Good,Manual,Rahim Yar Khan,1381149
+TR-1188,Massey Ferguson,MF 375,2025,1,75,520,Good,Synchromesh,Rawalpindi,1799559
+TR-1189,New Holland,NH 480S,2008,18,75,5907,Good,Power Shuttle,Rahim Yar Khan,860416
+TR-1190,John Deere,5303,2013,13,75,3250,Good,Power Shuttle,Lahore,1254407
+TR-1191,Ford,Ford 6610,2016,10,55,4626,Good,Manual,Lahore,881917
+TR-1192,Fiat,Fiat 480,2018,8,75,2963,Fair,Manual,Sukkur,1260717
+TR-1193,John Deere,5050D,2007,19,55,7699,Excellent,Manual,Lahore,750095
+TR-1194,Fiat,Fiat 780,2006,20,45,5853,Good,Manual,Sargodha,350000
+TR-1195,New Holland,NH 480S,2024,2,45,1485,Fair,Manual,Lahore,956037
+TR-1196,New Holland,NH 640,2020,6,85,3123,Excellent,Power Shuttle,Faisalabad,2181654
+TR-1197,Massey Ferguson,MF 385,2000,26,95,10264,Excellent,Manual,Rahim Yar Khan,986330
+TR-1198,Ford,Ford 4610,2015,11,45,4209,Fair,Manual,Multan,667484
+TR-1199,Fiat,Fiat 480,2025,1,95,728,Good,Manual,Rawalpindi,2659960
+TR-1200,John Deere,5050D,1998,28,95,8399,Good,Manual,Lahore,1081879
+TR-1201,New Holland,NH 480S,2013,13,110,4989,Excellent,Manual,Rahim Yar Khan,2524359
+TR-1202,Massey Ferguson,MF 375,2010,16,85,5872,Good,Synchromesh,Sukkur,1276209
+TR-1203,Massey Ferguson,MF 375,2007,19,50,4144,Good,Manual,Lahore,350000
+TR-1204,Fiat,Fiat 640,1998,28,50,11416,Excellent,Power Shuttle,Sargodha,350000
+TR-1205,New Holland,NH 70-56,2024,2,65,1077,Good,Manual,Lahore,1516254
+TR-1206,Ford,Ford 6610,2017,9,110,2717,Excellent,Manual,Lahore,3066403
+TR-1207,New Holland,NH 640,2011,15,85,5069,Good,Manual,Peshawar,1379194
+TR-1208,Fiat,Fiat 780,2017,9,65,3908,Excellent,Power Shuttle,Peshawar,1319433
+TR-1209,Fiat,Fiat 480,1995,31,65,7261,Excellent,Power Shuttle,Lahore,350000
+TR-1210,New Holland,NH 70-56,2012,14,110,4728,Good,Manual,Sukkur,1937522
+TR-1211,Fiat,Fiat 640,2025,1,50,493,Excellent,Manual,Peshawar,1529672
+TR-1212,New Holland,NH 640,2014,12,85,3519,Fair,Manual,Lahore,1070432
+TR-1213,John Deere,5075E,2011,15,50,5769,Excellent,Manual,Rawalpindi,438857
+TR-1214,New Holland,NH 70-56,2021,5,65,1677,Good,Synchromesh,Rahim Yar Khan,1573517
+TR-1215,New Holland,NH 70-56,2022,4,85,1732,Excellent,Manual,Peshawar,2131005
+TR-1216,Fiat,Fiat 480,2021,5,65,3305,Good,Manual,Peshawar,1479830
+TR-1217,Fiat,Fiat 480,2009,17,75,5636,Fair,Manual,Sargodha,572806
+TR-1218,Massey Ferguson,MF 350,2005,21,110,6043,Excellent,Manual,Lahore,2318241
+TR-1219,Massey Ferguson,MF 240,2019,7,95,3124,Poor,Manual,Lahore,1093563
+TR-1220,John Deere,5105,2022,4,85,1987,Excellent,Manual,Lahore,2140483
+TR-1221,Massey Ferguson,MF 350,2016,10,85,3376,Fair,Power Shuttle,Lahore,1381129
+TR-1222,New Holland,NH 70-56,2007,19,95,5817,Good,Power Shuttle,Peshawar,1473306
+TR-1223,Fiat,Fiat 640,1995,31,65,6406,Fair,Manual,Faisalabad,350000
+TR-1224,Massey Ferguson,MF 350,2011,15,75,4555,Good,Power Shuttle,Faisalabad,939935
+TR-1225,Massey Ferguson,MF 375,2000,26,55,8993,Good,Manual,Multan,350000
+TR-1226,John Deere,5105,1998,28,95,12118,Excellent,Manual,Lahore,1008801
+TR-1227,John Deere,5303,2014,12,110,3132,Excellent,Manual,Multan,2395790
+TR-1228,New Holland,NH 70-56,2010,16,50,5820,Fair,Manual,Rawalpindi,425667
+TR-1229,Fiat,Fiat 640,2009,17,65,7164,Good,Manual,Multan,893997
+TR-1230,John Deere,5303,2021,5,95,1890,Good,Manual,Rahim Yar Khan,2071120
+TR-1231,Massey Ferguson,MF 350,2009,17,95,7353,Fair,Manual,Faisalabad,1382489
+TR-1232,Fiat,Fiat 480,2000,26,85,8587,Good,Synchromesh,Faisalabad,708339
+TR-1233,Fiat,Fiat 480,2009,17,50,6837,Poor,Manual,Lahore,364329
+TR-1234,Massey Ferguson,MF 375,2008,18,50,8372,Fair,Manual,Peshawar,350000
+TR-1235,John Deere,5403,2022,4,110,1669,Good,Manual,Lahore,2361429
+TR-1236,Massey Ferguson,MF 240,2005,21,50,6549,Fair,Manual,Rawalpindi,403194
+TR-1237,Fiat,Fiat 780,2001,25,95,8053,Excellent,Manual,Sargodha,1275040
+TR-1238,Ford,Ford 6610,2003,23,55,9996,Good,Power Shuttle,Rawalpindi,370827
+TR-1239,Ford,Ford 3610,2020,6,45,2446,Good,Manual,Rahim Yar Khan,840157
+TR-1240,New Holland,NH 480S,2010,16,65,6109,Excellent,Manual,Lahore,1043437
+TR-1241,Massey Ferguson,MF 375,1999,27,45,9836,Fair,Manual,Lahore,350000
+TR-1242,Massey Ferguson,MF 350,2019,7,95,2625,Fair,Manual,Rawalpindi,1718002
+TR-1243,New Holland,NH 480S,2014,12,45,5294,Good,Manual,Rawalpindi,454268
+TR-1244,New Holland,NH 480S,2023,3,95,1924,Good,Manual,Rawalpindi,2290889
+TR-1245,New Holland,NH 640,2004,22,45,3844,Poor,Manual,Faisalabad,350000
+TR-1246,Fiat,Fiat 780,2012,14,50,5182,Good,Manual,Multan,574304
+TR-1247,Massey Ferguson,MF 375,1997,29,75,9514,Good,Manual,Multan,396792
+TR-1248,Fiat,Fiat 640,2007,19,50,8880,Good,Synchromesh,Lahore,350000
+TR-1249,New Holland,NH 70-56,2005,21,50,5056,Fair,Manual,Faisalabad,419432
+TR-1250,Massey Ferguson,MF 350,2011,15,110,6738,Good,Power Shuttle,Rawalpindi,1929675
+TR-1251,Fiat,Fiat 780,2024,2,85,1758,Fair,Power Shuttle,Lahore,1751694
+TR-1252,Fiat,Fiat 480,2024,2,85,816,Fair,Manual,Faisalabad,1543851
+TR-1253,New Holland,NH 640,2016,10,45,3968,Good,Manual,Rahim Yar Khan,483282
+TR-1254,Massey Ferguson,MF 240,2007,19,95,6740,Good,Manual,Sargodha,1910359
+TR-1255,New Holland,NH 55-56,2000,26,110,8320,Fair,Manual,Faisalabad,1228962
+TR-1256,Massey Ferguson,MF 260,2011,15,50,5558,Good,Manual,Sukkur,576757
+TR-1257,Ford,Ford 4610,2021,5,110,2884,Fair,Power Shuttle,Lahore,2056819
+TR-1258,John Deere,5303,2007,19,45,4328,Fair,Synchromesh,Peshawar,350000
+TR-1259,John Deere,5075E,2013,13,85,3708,Good,Manual,Multan,1545551
+TR-1260,John Deere,5105,2015,11,75,4169,Fair,Manual,Sukkur,1151918
+TR-1261,New Holland,NH 70-56,2013,13,65,5572,Fair,Manual,Rawalpindi,638107
+TR-1262,Ford,Ford 4610,2004,22,45,5375,Fair,Power Shuttle,Sargodha,350000
+TR-1263,Massey Ferguson,MF 350,1997,29,110,10298,Good,Manual,Peshawar,1255015
+TR-1264,Fiat,Fiat 480,2008,18,75,7326,Excellent,Manual,Rahim Yar Khan,1267045
+TR-1265,Massey Ferguson,MF 385,2020,6,65,2156,Good,Power Shuttle,Peshawar,1065392
+TR-1266,Fiat,Fiat 780,2013,13,55,5289,Good,Manual,Sargodha,805191
+TR-1267,Massey Ferguson,MF 260,1999,27,45,7137,Good,Synchromesh,Peshawar,350000
+TR-1268,Ford,Ford 3610,2023,3,45,2388,Fair,Manual,Sargodha,730234
+TR-1269,Fiat,Fiat 640,1999,27,55,9453,Good,Manual,Faisalabad,350000
+TR-1270,New Holland,NH 55-56,2014,12,55,5070,Good,Synchromesh,Lahore,853905
+TR-1271,Massey Ferguson,MF 240,2011,15,45,5868,Excellent,Manual,Peshawar,446844
+TR-1272,Massey Ferguson,MF 240,2015,11,55,4514,Fair,Manual,Peshawar,557337
+TR-1273,Fiat,Fiat 480,2004,22,50,8651,Good,Manual,Lahore,350000
+TR-1274,New Holland,NH 70-56,1999,27,65,8147,Excellent,Manual,Sargodha,350000
+TR-1275,New Holland,NH 55-56,1998,28,65,11191,Good,Manual,Rawalpindi,350000
+TR-1276,Ford,Ford 4610,2000,26,65,7687,Fair,Manual,Lahore,350000
+TR-1277,New Holland,NH 70-56,2020,6,50,2568,Good,Manual,Sargodha,676490
+TR-1278,New Holland,NH 70-56,1998,28,95,8288,Excellent,Manual,Lahore,1033114
+TR-1279,New Holland,NH 70-56,2024,2,55,1959,Poor,Power Shuttle,Rawalpindi,706807
+TR-1280,John Deere,5075E,2001,25,75,6834,Fair,Power Shuttle,Rahim Yar Khan,350000
+TR-1281,Ford,Ford 6610,2001,25,55,9127,Poor,Manual,Sukkur,350000
+TR-1282,Massey Ferguson,MF 375,2012,14,45,6034,Good,Manual,Sargodha,350000
+TR-1283,Fiat,Fiat 640,1997,29,85,11259,Good,Manual,Multan,675472
+TR-1284,Massey Ferguson,MF 260,1995,31,110,6464,Fair,Manual,Multan,858982
+TR-1285,Ford,Ford 3610,2018,8,110,3551,Good,Power Shuttle,Sargodha,2341256
+TR-1286,Fiat,Fiat 640,2019,7,65,2978,Fair,Power Shuttle,Faisalabad,1151704
+TR-1287,Ford,Ford 6610,1998,28,55,6873,Good,Manual,Rahim Yar Khan,350000
+TR-1288,New Holland,NH 70-56,2000,26,75,6537,Good,Manual,Faisalabad,594688
+TR-1289,Fiat,Fiat 780,2003,23,45,7191,Excellent,Manual,Sukkur,350000
+TR-1290,New Holland,NH 640,2016,10,50,2998,Excellent,Manual,Multan,934687
+TR-1291,Massey Ferguson,MF 350,2008,18,95,6440,Excellent,Manual,Rawalpindi,1636850
+TR-1292,Massey Ferguson,MF 350,2022,4,50,1831,Excellent,Synchromesh,Sargodha,1287244
+TR-1293,Fiat,Fiat 640,2006,20,75,3840,Poor,Power Shuttle,Sukkur,396064
+TR-1294,Fiat,Fiat 640,2022,4,45,1246,Excellent,Manual,Peshawar,1256878
+TR-1295,Ford,Ford 6610,2019,7,65,2652,Good,Manual,Peshawar,1275202
+TR-1296,Ford,Ford 3610,2025,1,55,448,Fair,Synchromesh,Lahore,1323646
+TR-1297,New Holland,NH 70-56,2014,12,45,3371,Good,Manual,Multan,730344
+TR-1298,Fiat,Fiat 640,2018,8,110,1761,Excellent,Manual,Rahim Yar Khan,2938215
+TR-1299,Massey Ferguson,MF 240,2019,7,95,2438,Fair,Manual,Multan,1603864
+TR-1300,Ford,Ford 4610,1998,28,50,11119,Good,Power Shuttle,Rahim Yar Khan,350000
+TR-1301,Ford,Ford 4610,2015,11,95,2306,Fair,Manual,Rahim Yar Khan,1589417
+TR-1302,Massey Ferguson,MF 240,2024,2,95,944,Fair,Manual,Sargodha,1789135
+TR-1303,Ford,Ford 4610,2018,8,75,1922,Poor,Power Shuttle,Rahim Yar Khan,996854
+TR-1304,New Holland,NH 640,2006,20,75,5443,Good,Power Shuttle,Faisalabad,953478
+TR-1305,Fiat,Fiat 780,2004,22,55,4841,Good,Synchromesh,Peshawar,373584
+TR-1306,Massey Ferguson,MF 260,2024,2,75,859,Good,Manual,Sukkur,1861293
+TR-1307,Fiat,Fiat 640,2016,10,75,5356,Excellent,Manual,Rawalpindi,1448059
+TR-1308,Ford,Ford 4610,2022,4,45,1942,Fair,Power Shuttle,Multan,610039
+TR-1309,Ford,Ford 6610,2001,25,110,4891,Excellent,Power Shuttle,Rawalpindi,1671754
+TR-1310,Massey Ferguson,MF 350,1997,29,65,10206,Good,Manual,Sukkur,350000
+TR-1311,New Holland,NH 70-56,2017,9,55,1948,Fair,Manual,Lahore,639137
+TR-1312,John Deere,5403,2022,4,45,1810,Good,Power Shuttle,Sukkur,794676
+TR-1313,Massey Ferguson,MF 375,2008,18,65,6579,Good,Power Shuttle,Multan,796942
+TR-1314,John Deere,5303,2018,8,95,2810,Good,Manual,Peshawar,1935042
+TR-1315,John Deere,5403,2004,22,45,6654,Fair,Manual,Rawalpindi,350000
+TR-1316,New Holland,NH 480S,2010,16,85,6818,Good,Manual,Rawalpindi,1232746
+TR-1317,John Deere,5403,2010,16,45,6043,Fair,Manual,Sargodha,350000
+TR-1318,John Deere,5075E,2016,10,75,2741,Excellent,Manual,Sargodha,1486623
+TR-1319,New Holland,NH 55-56,2025,1,65,384,Fair,Manual,Sukkur,1401179
+TR-1320,John Deere,5050D,2004,22,55,6686,Fair,Manual,Sukkur,350000
+TR-1321,John Deere,5303,2019,7,55,1334,Excellent,Manual,Lahore,905899
+TR-1322,John Deere,5303,2007,19,65,5043,Good,Manual,Rahim Yar Khan,543155
+TR-1323,Massey Ferguson,MF 260,2000,26,75,8282,Excellent,Power Shuttle,Multan,761697
+TR-1324,Massey Ferguson,MF 260,2006,20,50,5004,Fair,Manual,Sargodha,350000
+TR-1325,Massey Ferguson,MF 260,2003,23,45,6662,Good,Manual,Multan,350000
+TR-1326,New Holland,NH 640,2007,19,75,4975,Good,Power Shuttle,Lahore,841994
+TR-1327,Ford,Ford 4610,1998,28,85,6611,Excellent,Manual,Sargodha,666606
+TR-1328,John Deere,5075E,2018,8,110,2125,Excellent,Synchromesh,Sargodha,2896023
+TR-1329,John Deere,5403,2005,21,95,9177,Excellent,Power Shuttle,Rahim Yar Khan,1701630
+TR-1330,New Holland,NH 480S,2014,12,65,3723,Good,Manual,Multan,1222487
+TR-1331,John Deere,5303,2012,14,110,4101,Good,Synchromesh,Peshawar,1891896
+TR-1332,Massey Ferguson,MF 350,2020,6,45,2637,Fair,Manual,Multan,816218
+TR-1333,Ford,Ford 3610,2005,21,55,9530,Good,Manual,Multan,350000
+TR-1334,Fiat,Fiat 780,2019,7,95,1974,Good,Manual,Rahim Yar Khan,2034375
+TR-1335,John Deere,5075E,2015,11,110,4633,Poor,Manual,Sargodha,1391726
+TR-1336,Massey Ferguson,MF 350,1998,28,50,7975,Fair,Synchromesh,Lahore,350000
+TR-1337,Fiat,Fiat 780,2012,14,110,6417,Fair,Manual,Multan,1359339
+TR-1338,Ford,Ford 4610,1995,31,85,11982,Good,Manual,Rawalpindi,655999
+TR-1339,Fiat,Fiat 780,2021,5,55,3078,Good,Manual,Peshawar,1156115
+TR-1340,Massey Ferguson,MF 385,2001,25,65,8897,Excellent,Manual,Peshawar,375004
+TR-1341,Fiat,Fiat 640,2000,26,45,7448,Fair,Manual,Rahim Yar Khan,350000
+TR-1342,New Holland,NH 55-56,2025,1,65,1192,Excellent,Manual,Faisalabad,2023393
+TR-1343,Fiat,Fiat 780,2009,17,95,6125,Good,Power Shuttle,Lahore,1291324
+TR-1344,John Deere,5303,2012,14,45,4779,Good,Manual,Rawalpindi,426691
+TR-1345,John Deere,5050D,2018,8,75,3136,Good,Power Shuttle,Multan,1126325
+TR-1346,New Holland,NH 640,2005,21,50,4161,Good,Manual,Faisalabad,350000
+TR-1347,Massey Ferguson,MF 385,2014,12,75,4504,Excellent,Power Shuttle,Lahore,1453834
+TR-1348,John Deere,5403,2018,8,75,2467,Good,Power Shuttle,Rahim Yar Khan,1551781
+TR-1349,Ford,Ford 3610,2009,17,65,5874,Good,Manual,Faisalabad,610931
+TR-1350,John Deere,5075E,2010,16,95,5294,Poor,Manual,Sargodha,907420
+TR-1351,John Deere,5075E,2001,25,50,5909,Fair,Power Shuttle,Sukkur,350000
+TR-1352,Massey Ferguson,MF 375,2015,11,110,3377,Fair,Manual,Faisalabad,1830376
+TR-1353,Fiat,Fiat 640,2004,22,45,8766,Fair,Synchromesh,Sukkur,350000
+TR-1354,John Deere,5303,2020,6,45,2150,Good,Manual,Peshawar,835836
+TR-1355,New Holland,NH 480S,2006,20,85,7497,Excellent,Manual,Rawalpindi,1066236
+TR-1356,Fiat,Fiat 480,2018,8,55,3146,Good,Manual,Lahore,1027519
+TR-1357,Ford,Ford 6610,2008,18,85,4833,Good,Synchromesh,Rawalpindi,1490417
+TR-1358,Massey Ferguson,MF 375,2019,7,110,3418,Good,Manual,Rawalpindi,2355993
+TR-1359,Ford,Ford 3610,1999,27,85,10394,Good,Power Shuttle,Multan,851603
+TR-1360,Fiat,Fiat 640,2020,6,45,2593,Good,Power Shuttle,Rahim Yar Khan,685511
+TR-1361,Fiat,Fiat 640,2015,11,65,3150,Good,Manual,Faisalabad,1071221
+TR-1362,Fiat,Fiat 780,2012,14,75,3234,Good,Manual,Lahore,966788
+TR-1363,Ford,Ford 4610,1999,27,95,10580,Excellent,Power Shuttle,Peshawar,1343421
+TR-1364,Fiat,Fiat 480,1997,29,75,12405,Fair,Manual,Sargodha,350000
+TR-1365,Ford,Ford 6610,2017,9,75,3150,Excellent,Power Shuttle,Rahim Yar Khan,1487828
+TR-1366,Fiat,Fiat 480,2020,6,50,2088,Excellent,Manual,Rahim Yar Khan,994080
+TR-1367,New Holland,NH 480S,1999,27,45,5128,Good,Manual,Lahore,350000
+TR-1368,Fiat,Fiat 640,2018,8,110,2576,Good,Power Shuttle,Rahim Yar Khan,2489939
+TR-1369,Ford,Ford 6610,2011,15,110,6464,Good,Manual,Multan,2199969
+TR-1370,John Deere,5403,2013,13,95,3765,Good,Manual,Rahim Yar Khan,1713406
+TR-1371,Fiat,Fiat 780,2013,13,65,3311,Good,Manual,Peshawar,785637
+TR-1372,John Deere,5403,2019,7,50,2177,Good,Manual,Peshawar,938114
+TR-1373,New Holland,NH 640,2015,11,55,5032,Fair,Manual,Multan,857801
+TR-1374,Massey Ferguson,MF 240,2006,20,65,5651,Fair,Power Shuttle,Faisalabad,350000
+TR-1375,New Holland,NH 480S,2019,7,85,2445,Good,Manual,Faisalabad,1630135
+TR-1376,Fiat,Fiat 480,2023,3,65,1788,Good,Manual,Rawalpindi,1554824
+TR-1377,John Deere,5075E,2003,23,65,5143,Fair,Manual,Peshawar,428715
+TR-1378,John Deere,5303,1995,31,75,13484,Excellent,Manual,Multan,350000
+TR-1379,Ford,Ford 4610,2012,14,65,3530,Good,Manual,Sargodha,975067
+TR-1380,John Deere,5105,2015,11,110,3317,Good,Synchromesh,Faisalabad,2351876
+TR-1381,Ford,Ford 6610,1998,28,85,10088,Fair,Power Shuttle,Rahim Yar Khan,559143
+TR-1382,Massey Ferguson,MF 375,2025,1,85,617,Excellent,Manual,Lahore,2451412
+TR-1383,Fiat,Fiat 480,2004,22,45,7116,Good,Manual,Lahore,350000
+TR-1384,Ford,Ford 3610,2019,7,65,4092,Fair,Manual,Sukkur,966434
+TR-1385,Massey Ferguson,MF 385,2001,25,75,9737,Good,Manual,Peshawar,775323
+TR-1386,John Deere,5105,2016,10,65,3333,Excellent,Manual,Multan,1714819
+TR-1387,John Deere,5303,2017,9,55,3103,Poor,Manual,Sargodha,473708
+TR-1388,Massey Ferguson,MF 385,1995,31,55,5449,Good,Manual,Rawalpindi,350000
+TR-1389,John Deere,5050D,2011,15,75,5342,Good,Manual,Rahim Yar Khan,1175627
+TR-1390,Massey Ferguson,MF 240,2018,8,45,3928,Excellent,Manual,Multan,615905
+TR-1391,Ford,Ford 4610,2023,3,45,2062,Good,Synchromesh,Sukkur,763683
+TR-1392,Ford,Ford 3610,2023,3,85,1255,Good,Manual,Lahore,1663794
+TR-1393,Massey Ferguson,MF 240,1996,30,85,6988,Excellent,Manual,Multan,735410
+TR-1394,Ford,Ford 6610,2022,4,50,2045,Excellent,Manual,Rahim Yar Khan,1241251
+TR-1395,Ford,Ford 4610,2020,6,75,1500,Fair,Manual,Sargodha,1203916
+TR-1396,Ford,Ford 4610,2005,21,65,6580,Excellent,Power Shuttle,Peshawar,947819
+TR-1397,New Holland,NH 480S,2003,23,95,6077,Excellent,Manual,Sargodha,1735473
+TR-1398,Fiat,Fiat 480,2001,25,75,7214,Good,Manual,Faisalabad,931116
+TR-1399,John Deere,5105,2016,10,50,2817,Fair,Manual,Rahim Yar Khan,611779
+TR-1400,New Holland,NH 70-56,2011,15,85,5347,Excellent,Power Shuttle,Sukkur,1856841
+TR-1401,Ford,Ford 6610,2011,15,75,6063,Good,Manual,Faisalabad,1155382
+TR-1402,Massey Ferguson,MF 350,1996,30,75,7942,Excellent,Manual,Faisalabad,524552
+TR-1403,Ford,Ford 3610,2000,26,85,6910,Excellent,Manual,Faisalabad,937490
+TR-1404,Fiat,Fiat 480,2008,18,110,5632,Excellent,Manual,Multan,1819257
+TR-1405,Ford,Ford 4610,2000,26,50,8496,Fair,Manual,Sukkur,350000
+TR-1406,Massey Ferguson,MF 260,1996,30,85,12982,Excellent,Manual,Lahore,904068
+TR-1407,Fiat,Fiat 640,1995,31,45,9953,Excellent,Manual,Sargodha,350000
+TR-1408,Ford,Ford 6610,2004,22,65,5029,Good,Power Shuttle,Peshawar,558110
+TR-1409,Fiat,Fiat 780,2015,11,85,2464,Fair,Manual,Multan,1393429
+TR-1410,John Deere,5303,1999,27,50,8983,Good,Manual,Lahore,350000
+TR-1411,John Deere,5075E,1996,30,55,7459,Good,Manual,Sargodha,350000
+TR-1412,Ford,Ford 3610,2016,10,45,3373,Excellent,Synchromesh,Peshawar,724035
+TR-1413,Fiat,Fiat 480,2010,16,55,4783,Good,Manual,Sukkur,504481
+TR-1414,Massey Ferguson,MF 385,2019,7,95,2868,Good,Power Shuttle,Peshawar,2204523
+TR-1415,Ford,Ford 4610,1996,30,85,6415,Good,Manual,Sukkur,538711
+TR-1416,John Deere,5050D,2004,22,45,10159,Good,Manual,Rahim Yar Khan,350000
+TR-1417,John Deere,5303,1996,30,65,11202,Good,Manual,Peshawar,350000
+TR-1418,Ford,Ford 4610,2010,16,85,3496,Excellent,Manual,Sargodha,1417404
+TR-1419,Fiat,Fiat 780,2010,16,65,5858,Good,Synchromesh,Sargodha,840085
+TR-1420,John Deere,5050D,2013,13,110,5299,Excellent,Synchromesh,Sukkur,2410289
+TR-1421,Fiat,Fiat 480,2023,3,75,2066,Fair,Manual,Sargodha,1425841
+TR-1422,John Deere,5403,2001,25,55,8978,Poor,Manual,Rawalpindi,350000
+TR-1423,John Deere,5050D,2016,10,45,4996,Poor,Synchromesh,Rahim Yar Khan,350000
+TR-1424,New Holland,NH 640,2006,20,65,5126,Fair,Manual,Multan,524677
+TR-1425,John Deere,5403,2018,8,50,2440,Good,Manual,Peshawar,1073852
+TR-1426,Massey Ferguson,MF 385,2009,17,65,4540,Fair,Manual,Multan,678940
+TR-1427,Ford,Ford 3610,2002,24,50,9178,Good,Manual,Lahore,350000
+TR-1428,Ford,Ford 4610,2000,26,85,5891,Good,Manual,Multan,643205
+TR-1429,Fiat,Fiat 640,2022,4,45,1759,Good,Manual,Faisalabad,821438
+TR-1430,John Deere,5403,2021,5,65,2571,Good,Manual,Sargodha,1355062
+TR-1431,Massey Ferguson,MF 240,2004,22,95,5902,Fair,Manual,Multan,754252
+TR-1432,Fiat,Fiat 640,1997,29,65,12868,Good,Manual,Lahore,350000
+TR-1433,New Holland,NH 480S,2013,13,110,5745,Good,Manual,Lahore,1968191
+TR-1434,Fiat,Fiat 480,2025,1,95,668,Fair,Power Shuttle,Faisalabad,1825094
+TR-1435,Fiat,Fiat 480,2011,15,45,6328,Excellent,Manual,Lahore,416315
+TR-1436,John Deere,5075E,2001,25,110,10304,Good,Manual,Sukkur,1378809
+TR-1437,New Holland,NH 640,2015,11,65,4468,Fair,Synchromesh,Rawalpindi,911088
+TR-1438,Fiat,Fiat 480,2014,12,50,3126,Good,Synchromesh,Sukkur,681816
+TR-1439,Massey Ferguson,MF 350,2020,6,65,2299,Good,Manual,Sargodha,1265005
+TR-1440,Massey Ferguson,MF 385,2025,1,55,838,Excellent,Manual,Sargodha,1696795
+TR-1441,Ford,Ford 4610,1998,28,85,6669,Good,Power Shuttle,Sargodha,849256
+TR-1442,New Holland,NH 640,2008,18,75,5757,Fair,Power Shuttle,Rahim Yar Khan,608460
+TR-1443,New Holland,NH 55-56,2014,12,50,2813,Good,Synchromesh,Multan,663000
+TR-1444,Ford,Ford 4610,2016,10,55,4054,Good,Power Shuttle,Rawalpindi,997729
+TR-1445,Fiat,Fiat 640,2009,17,95,7727,Excellent,Manual,Multan,1983262
+TR-1446,New Holland,NH 55-56,2018,8,85,2856,Excellent,Manual,Rawalpindi,2133355
+TR-1447,Massey Ferguson,MF 260,2002,24,45,8662,Poor,Manual,Multan,350000
+TR-1448,Massey Ferguson,MF 260,2015,11,50,3796,Good,Manual,Faisalabad,761257
+TR-1449,John Deere,5105,2009,17,75,5292,Good,Manual,Peshawar,1151786
+TR-1450,New Holland,NH 55-56,2016,10,85,3519,Excellent,Manual,Sukkur,1967507
+TR-1451,Fiat,Fiat 640,2014,12,95,5262,Good,Manual,Lahore,1790360
+TR-1452,Ford,Ford 4610,2022,4,110,2468,Fair,Power Shuttle,Lahore,1996407
+TR-1453,Ford,Ford 6610,2008,18,110,5321,Good,Manual,Sukkur,1659667
+TR-1454,Fiat,Fiat 480,2021,5,75,1911,Excellent,Manual,Faisalabad,1914216
+TR-1455,John Deere,5303,2023,3,45,1394,Good,Manual,Rawalpindi,867522
+TR-1456,Ford,Ford 3610,2003,23,45,6936,Fair,Manual,Sukkur,350000
+TR-1457,New Holland,NH 55-56,2002,24,95,5233,Good,Power Shuttle,Rahim Yar Khan,1431580
+TR-1458,John Deere,5303,2020,6,50,2427,Fair,Manual,Rawalpindi,869062
+TR-1459,New Holland,NH 640,2022,4,95,2731,Good,Synchromesh,Lahore,1900010
+TR-1460,Massey Ferguson,MF 240,2020,6,65,3241,Fair,Manual,Rahim Yar Khan,914922
+TR-1461,John Deere,5050D,2011,15,45,5988,Good,Manual,Multan,350000
+TR-1462,Ford,Ford 6610,2025,1,85,608,Excellent,Manual,Rahim Yar Khan,2369742
+TR-1463,John Deere,5050D,1996,30,65,10477,Good,Manual,Rawalpindi,350000
+TR-1464,John Deere,5105,2019,7,110,2519,Excellent,Power Shuttle,Faisalabad,2652812
+TR-1465,John Deere,5403,2018,8,110,3667,Fair,Manual,Multan,1983019
+TR-1466,John Deere,5105,2024,2,55,2160,Fair,Power Shuttle,Rawalpindi,996799
+TR-1467,New Holland,NH 70-56,1997,29,75,6195,Good,Manual,Multan,425998
+TR-1468,Massey Ferguson,MF 385,2002,24,65,4493,Good,Power Shuttle,Rahim Yar Khan,475457
+TR-1469,Fiat,Fiat 640,2006,20,75,4462,Excellent,Manual,Lahore,1014532
+TR-1470,John Deere,5303,1995,31,95,5635,Fair,Power Shuttle,Rawalpindi,472702
+TR-1471,Ford,Ford 6610,2004,22,65,4823,Good,Manual,Peshawar,564443
+TR-1472,John Deere,5303,2014,12,95,4396,Excellent,Manual,Faisalabad,2065137
+TR-1473,Ford,Ford 4610,1997,29,55,6316,Good,Manual,Peshawar,350000
+TR-1474,New Holland,NH 640,2000,26,45,5923,Excellent,Synchromesh,Peshawar,350000
+TR-1475,Ford,Ford 4610,2001,25,110,5578,Good,Manual,Sukkur,1641745
+TR-1476,Fiat,Fiat 640,2014,12,55,5094,Good,Manual,Rahim Yar Khan,1124418
+TR-1477,Massey Ferguson,MF 375,2017,9,110,4430,Excellent,Power Shuttle,Rawalpindi,2884529
+TR-1478,Ford,Ford 6610,2019,7,45,2388,Poor,Manual,Faisalabad,406598
+TR-1479,Ford,Ford 3610,2021,5,95,1476,Excellent,Manual,Rawalpindi,2390389
+TR-1480,Massey Ferguson,MF 385,2012,14,45,6477,Excellent,Manual,Rahim Yar Khan,388438
+TR-1481,Fiat,Fiat 640,2005,21,110,8858,Excellent,Manual,Rawalpindi,1886562
+TR-1482,John Deere,5303,2013,13,110,3842,Fair,Synchromesh,Multan,1698950
+TR-1483,Ford,Ford 4610,1999,27,75,6407,Good,Power Shuttle,Rahim Yar Khan,350000
+TR-1484,Massey Ferguson,MF 385,2013,13,85,4431,Good,Manual,Rawalpindi,1570627
+TR-1485,New Holland,NH 55-56,2005,21,55,7776,Excellent,Synchromesh,Sukkur,392447
+TR-1486,Massey Ferguson,MF 385,2018,8,65,2453,Excellent,Manual,Lahore,1569689
+TR-1487,New Holland,NH 480S,2006,20,110,5204,Good,Manual,Rawalpindi,1600318
+TR-1488,Fiat,Fiat 480,2004,22,55,8961,Fair,Manual,Multan,350000
+TR-1489,John Deere,5075E,2002,24,75,4786,Fair,Manual,Faisalabad,734469
+TR-1490,Massey Ferguson,MF 375,2018,8,45,2775,Excellent,Manual,Sukkur,713158
+TR-1491,Ford,Ford 4610,2022,4,75,1833,Good,Synchromesh,Faisalabad,1534326
+TR-1492,Fiat,Fiat 780,2022,4,50,1476,Fair,Power Shuttle,Peshawar,923722
+TR-1493,Massey Ferguson,MF 385,2003,23,50,6519,Good,Manual,Sukkur,350000
+TR-1494,Ford,Ford 3610,1998,28,65,5484,Fair,Manual,Faisalabad,350000
+TR-1495,Massey Ferguson,MF 350,1999,27,75,9166,Excellent,Power Shuttle,Lahore,892643
+TR-1496,New Holland,NH 55-56,2015,11,95,3638,Fair,Synchromesh,Multan,1355503
+TR-1497,Massey Ferguson,MF 350,2002,24,65,10360,Fair,Power Shuttle,Peshawar,497013
+TR-1498,Massey Ferguson,MF 375,2017,9,95,2984,Fair,Manual,Rahim Yar Khan,1499898
+TR-1499,Massey Ferguson,MF 385,2003,23,65,6994,Good,Power Shuttle,Faisalabad,350000
+TR-1500,Fiat,Fiat 640,2009,17,50,4299,Good,Manual,Sukkur,511070
+TR-1501,Massey Ferguson,MF 260,2009,17,65,4458,Fair,Manual,Multan,647433
+TR-1502,Ford,Ford 6610,2010,16,50,7831,Good,Manual,Rawalpindi,414512
+TR-1503,New Holland,NH 640,2008,18,110,7208,Good,Manual,Lahore,1716572
+TR-1504,New Holland,NH 480S,2002,24,45,9226,Fair,Manual,Multan,350000
+TR-1505,Massey Ferguson,MF 240,2012,14,95,4789,Fair,Manual,Multan,1090416
+TR-1506,Fiat,Fiat 780,2004,22,75,8584,Fair,Manual,Rahim Yar Khan,631243
+TR-1507,Fiat,Fiat 780,2022,4,110,2205,Excellent,Power Shuttle,Multan,3277814
+TR-1508,Ford,Ford 4610,2014,12,110,3465,Fair,Manual,Rahim Yar Khan,1514568
+TR-1509,Massey Ferguson,MF 375,2000,26,65,8001,Fair,Manual,Lahore,350000
+TR-1510,New Holland,NH 55-56,2006,20,50,8671,Excellent,Manual,Lahore,350000
+TR-1511,Fiat,Fiat 480,1996,30,55,10073,Good,Synchromesh,Rawalpindi,350000
+TR-1512,Massey Ferguson,MF 350,2001,25,95,9756,Good,Manual,Rahim Yar Khan,795728
+TR-1513,Fiat,Fiat 640,2010,16,110,6153,Good,Manual,Rahim Yar Khan,1760579
+TR-1514,Fiat,Fiat 780,1997,29,65,8777,Poor,Manual,Faisalabad,350000
+TR-1515,New Holland,NH 55-56,2007,19,85,6294,Good,Power Shuttle,Faisalabad,1347960
+TR-1516,John Deere,5050D,1997,29,45,7816,Fair,Synchromesh,Rawalpindi,350000
+TR-1517,Ford,Ford 6610,2021,5,45,1548,Poor,Manual,Lahore,552563
+TR-1518,Ford,Ford 3610,2012,14,55,5203,Good,Manual,Sargodha,699901
+TR-1519,New Holland,NH 640,2005,21,50,6708,Fair,Synchromesh,Faisalabad,364139
+TR-1520,Fiat,Fiat 480,2002,24,65,7355,Good,Manual,Multan,520329
+TR-1521,Massey Ferguson,MF 260,2000,26,95,5274,Fair,Manual,Lahore,976143
+TR-1522,Fiat,Fiat 480,1995,31,50,8132,Excellent,Manual,Sargodha,350000
+TR-1523,New Holland,NH 70-56,2022,4,45,2560,Fair,Manual,Peshawar,614372
+TR-1524,Ford,Ford 3610,1995,31,50,10493,Excellent,Manual,Multan,350000
+TR-1525,Fiat,Fiat 640,2017,9,45,3451,Good,Manual,Sukkur,835765
+TR-1526,Ford,Ford 4610,2002,24,50,8937,Fair,Manual,Rahim Yar Khan,350000
+TR-1527,Massey Ferguson,MF 240,1999,27,55,7881,Good,Synchromesh,Lahore,350000
+TR-1528,Ford,Ford 6610,2022,4,75,2254,Good,Manual,Sukkur,1461568
+TR-1529,Ford,Ford 3610,2010,16,55,3331,Good,Power Shuttle,Rawalpindi,640171
+TR-1530,John Deere,5403,2005,21,55,5850,Fair,Manual,Rahim Yar Khan,350000
+TR-1531,John Deere,5105,1999,27,75,6711,Excellent,Manual,Rahim Yar Khan,783876
+TR-1532,John Deere,5075E,1998,28,75,11284,Excellent,Manual,Multan,515268
+TR-1533,Ford,Ford 4610,2024,2,110,1226,Good,Synchromesh,Sukkur,2409696
+TR-1534,New Holland,NH 70-56,2000,26,110,11601,Good,Power Shuttle,Rahim Yar Khan,1181004
+TR-1535,Ford,Ford 4610,2008,18,65,5309,Excellent,Manual,Faisalabad,881349
+TR-1536,New Holland,NH 55-56,2016,10,95,2825,Good,Power Shuttle,Lahore,1766954
+TR-1537,New Holland,NH 640,2013,13,95,5600,Good,Manual,Faisalabad,1626104
+TR-1538,John Deere,5403,2003,23,65,8590,Excellent,Synchromesh,Multan,722294
+TR-1539,Fiat,Fiat 640,2006,20,55,4644,Good,Power Shuttle,Sargodha,519194
+TR-1540,Massey Ferguson,MF 260,2005,21,55,7250,Fair,Synchromesh,Peshawar,472728
+TR-1541,John Deere,5303,2008,18,45,3116,Excellent,Manual,Multan,350000
+TR-1542,John Deere,5303,2017,9,45,3606,Good,Manual,Lahore,569738
+TR-1543,Fiat,Fiat 640,2010,16,95,4825,Good,Manual,Rahim Yar Khan,1645353
+TR-1544,Massey Ferguson,MF 350,1995,31,65,5895,Good,Manual,Sukkur,350000
+TR-1545,Ford,Ford 6610,2025,1,85,874,Fair,Manual,Sukkur,1590144
+TR-1546,Ford,Ford 3610,2007,19,110,5915,Good,Manual,Rawalpindi,1775959
+TR-1547,John Deere,5105,2017,9,85,2890,Good,Manual,Multan,1924562
+TR-1548,Massey Ferguson,MF 350,2015,11,65,3166,Excellent,Manual,Lahore,1425725
+TR-1549,John Deere,5050D,2015,11,45,4386,Good,Manual,Rawalpindi,685533
+TR-1550,New Holland,NH 55-56,2024,2,95,1171,Good,Manual,Rahim Yar Khan,2508613
+TR-1551,John Deere,5105,2007,19,95,3793,Excellent,Synchromesh,Sargodha,1918181
+TR-1552,John Deere,5403,1996,30,45,6575,Good,Manual,Multan,350000
+TR-1553,Ford,Ford 4610,1998,28,85,8478,Poor,Manual,Sargodha,522562
+TR-1554,Ford,Ford 6610,2022,4,50,922,Good,Power Shuttle,Lahore,1208308
+TR-1555,Ford,Ford 4610,2000,26,50,9466,Good,Manual,Sargodha,350000
+TR-1556,New Holland,NH 70-56,2020,6,45,3318,Fair,Manual,Sargodha,620730
+TR-1557,Ford,Ford 4610,2025,1,50,1693,Fair,Manual,Lahore,1009243
+TR-1558,Massey Ferguson,MF 260,2021,5,75,3308,Good,Manual,Lahore,1597344
+TR-1559,Fiat,Fiat 780,2017,9,65,2729,Fair,Synchromesh,Multan,825881
+TR-1560,Massey Ferguson,MF 350,2021,5,65,1870,Fair,Manual,Sargodha,1010003
+TR-1561,Massey Ferguson,MF 350,1999,27,45,9254,Good,Manual,Rawalpindi,350000
+TR-1562,Ford,Ford 4610,2019,7,55,4012,Good,Manual,Peshawar,863946
+TR-1563,Fiat,Fiat 480,1997,29,110,11338,Good,Manual,Lahore,1153196
+TR-1564,Fiat,Fiat 480,1995,31,85,10385,Poor,Power Shuttle,Rahim Yar Khan,412339
+TR-1565,Fiat,Fiat 640,1998,28,45,10779,Good,Manual,Sargodha,350000
+TR-1566,New Holland,NH 640,2019,7,50,2121,Excellent,Manual,Lahore,1187716
+TR-1567,Ford,Ford 3610,2014,12,85,3102,Fair,Manual,Rawalpindi,1083293
+TR-1568,Fiat,Fiat 780,1996,30,55,12694,Good,Manual,Sukkur,350000
+TR-1569,New Holland,NH 640,2020,6,50,2195,Excellent,Manual,Multan,1017684
+TR-1570,John Deere,5050D,2024,2,95,1238,Good,Power Shuttle,Sargodha,2113897
+TR-1571,John Deere,5403,2024,2,110,921,Good,Power Shuttle,Sukkur,2570383
+TR-1572,New Holland,NH 640,1999,27,75,6878,Fair,Synchromesh,Lahore,608911
+TR-1573,New Holland,NH 55-56,1997,29,50,11017,Excellent,Power Shuttle,Lahore,350000
+TR-1574,Ford,Ford 4610,2023,3,75,2363,Fair,Manual,Rahim Yar Khan,1627810
+TR-1575,Ford,Ford 3610,2022,4,85,1836,Good,Manual,Rahim Yar Khan,1608133
+TR-1576,John Deere,5303,2023,3,75,1600,Excellent,Power Shuttle,Sargodha,1780869
+TR-1577,Fiat,Fiat 480,2003,23,85,8182,Poor,Power Shuttle,Sukkur,699538
+TR-1578,John Deere,5050D,2014,12,85,2777,Good,Power Shuttle,Peshawar,1779685
+TR-1579,Fiat,Fiat 640,2000,26,85,5861,Good,Manual,Sukkur,737566
+TR-1580,Fiat,Fiat 780,2012,14,85,4199,Good,Manual,Lahore,1442349
+TR-1581,Ford,Ford 3610,2000,26,85,5619,Fair,Power Shuttle,Peshawar,782034
+TR-1582,Massey Ferguson,MF 350,2013,13,50,5104,Good,Power Shuttle,Sargodha,554033
+TR-1583,Massey Ferguson,MF 240,2022,4,85,1012,Excellent,Synchromesh,Lahore,2342760
+TR-1584,New Holland,NH 70-56,2006,20,50,4957,Excellent,Manual,Rahim Yar Khan,350000
+TR-1585,Ford,Ford 3610,2019,7,85,3845,Good,Manual,Rawalpindi,1530107
+TR-1586,Fiat,Fiat 780,2005,21,75,4638,Fair,Manual,Faisalabad,646984
+TR-1587,Massey Ferguson,MF 375,1996,30,95,11335,Good,Power Shuttle,Peshawar,856829
+TR-1588,Fiat,Fiat 640,2009,17,85,6799,Excellent,Manual,Faisalabad,1528179
+TR-1589,Massey Ferguson,MF 375,2006,20,55,6609,Excellent,Manual,Lahore,350000
+TR-1590,Massey Ferguson,MF 260,2006,20,85,4907,Good,Synchromesh,Sukkur,1264449
+TR-1591,Massey Ferguson,MF 350,2003,23,85,7304,Fair,Manual,Rahim Yar Khan,799891
+TR-1592,Ford,Ford 4610,2015,11,75,3919,Good,Power Shuttle,Multan,1162907
+TR-1593,John Deere,5403,2018,8,110,3382,Poor,Manual,Multan,1565477
+TR-1594,Fiat,Fiat 640,1996,30,65,9020,Good,Power Shuttle,Faisalabad,350000
+TR-1595,Ford,Ford 3610,2016,10,75,1907,Excellent,Manual,Rawalpindi,1624977
+TR-1596,Ford,Ford 3610,1997,29,55,8406,Fair,Synchromesh,Faisalabad,350000
+TR-1597,Ford,Ford 3610,2006,20,65,5167,Good,Synchromesh,Lahore,930095
+TR-1598,Ford,Ford 6610,2022,4,45,2899,Fair,Manual,Rawalpindi,802936
+TR-1599,Ford,Ford 3610,2024,2,45,1015,Poor,Manual,Multan,686214
+TR-1600,New Holland,NH 480S,2020,6,110,2391,Excellent,Manual,Sukkur,2752670
+TR-1601,Fiat,Fiat 640,2010,16,55,5964,Excellent,Manual,Rahim Yar Khan,694300
+TR-1602,Ford,Ford 3610,2015,11,75,4654,Fair,Power Shuttle,Peshawar,984280
+TR-1603,Fiat,Fiat 780,2022,4,50,2549,Good,Manual,Rahim Yar Khan,1137384
+TR-1604,New Holland,NH 480S,2018,8,55,3902,Excellent,Manual,Lahore,1291217
+TR-1605,New Holland,NH 55-56,2020,6,95,2626,Excellent,Manual,Faisalabad,2772713
+TR-1606,Fiat,Fiat 480,2024,2,65,664,Excellent,Power Shuttle,Lahore,1441546
+TR-1607,Massey Ferguson,MF 385,1995,31,65,12966,Fair,Synchromesh,Peshawar,350000
+TR-1608,John Deere,5075E,2015,11,85,2311,Excellent,Manual,Rahim Yar Khan,2148446
+TR-1609,Massey Ferguson,MF 240,1997,29,45,8024,Good,Manual,Peshawar,350000
+TR-1610,Massey Ferguson,MF 240,2014,12,110,3931,Good,Manual,Multan,2271882
+TR-1611,Massey Ferguson,MF 385,1996,30,65,9450,Good,Manual,Rahim Yar Khan,350000
+TR-1612,Ford,Ford 6610,2003,23,55,9141,Excellent,Manual,Rawalpindi,350000
+TR-1613,New Holland,NH 55-56,2013,13,65,5079,Fair,Manual,Sukkur,600476
+TR-1614,Massey Ferguson,MF 385,2009,17,110,4781,Excellent,Manual,Peshawar,2274068
+TR-1615,New Holland,NH 55-56,2012,14,110,5887,Fair,Manual,Sukkur,1800397
+TR-1616,Fiat,Fiat 480,2020,6,110,3195,Fair,Manual,Sargodha,2130342
+TR-1617,John Deere,5403,2005,21,55,5955,Good,Manual,Rahim Yar Khan,371857
+TR-1618,Fiat,Fiat 640,2019,7,50,3312,Good,Manual,Rahim Yar Khan,738734
+TR-1619,Fiat,Fiat 640,2017,9,85,3386,Good,Power Shuttle,Sukkur,1929969
+TR-1620,Ford,Ford 4610,2010,16,45,6896,Good,Power Shuttle,Sargodha,424698
+TR-1621,John Deere,5050D,2016,10,65,4863,Fair,Manual,Rawalpindi,772262
+TR-1622,Fiat,Fiat 780,2011,15,55,5261,Fair,Manual,Faisalabad,537970
+TR-1623,Fiat,Fiat 480,1999,27,75,7839,Good,Power Shuttle,Peshawar,586927
+TR-1624,John Deere,5403,2006,20,45,3579,Good,Synchromesh,Peshawar,350000
+TR-1625,John Deere,5105,2005,21,50,7807,Fair,Manual,Rahim Yar Khan,350000
+TR-1626,Fiat,Fiat 480,2024,2,55,1543,Poor,Manual,Sukkur,856669
+TR-1627,John Deere,5050D,2009,17,95,4512,Good,Manual,Lahore,1497882
+TR-1628,Fiat,Fiat 780,2021,5,95,2249,Good,Manual,Rahim Yar Khan,2297505
+TR-1629,Fiat,Fiat 780,1997,29,85,9653,Good,Manual,Lahore,411901
+TR-1630,Ford,Ford 4610,1995,31,85,7730,Poor,Manual,Rawalpindi,568074
+TR-1631,Massey Ferguson,MF 350,2014,12,50,2853,Excellent,Manual,Rahim Yar Khan,810969
+TR-1632,Fiat,Fiat 480,2023,3,50,1816,Good,Manual,Peshawar,1248713
+TR-1633,New Holland,NH 55-56,2010,16,85,3870,Good,Manual,Sukkur,1379741
+TR-1634,Massey Ferguson,MF 350,1996,30,65,6245,Good,Manual,Rawalpindi,350000
+TR-1635,Massey Ferguson,MF 240,1996,30,65,8989,Good,Manual,Rawalpindi,350000
+TR-1636,Massey Ferguson,MF 240,1997,29,55,5398,Poor,Manual,Faisalabad,350000
+TR-1637,Ford,Ford 6610,2002,24,75,9078,Excellent,Manual,Rahim Yar Khan,914505
+TR-1638,Fiat,Fiat 640,2018,8,55,3745,Good,Power Shuttle,Lahore,987889
+TR-1639,Ford,Ford 4610,2022,4,75,1933,Excellent,Manual,Lahore,1964725
+TR-1640,Fiat,Fiat 480,2009,17,50,4411,Excellent,Power Shuttle,Rahim Yar Khan,638087
+TR-1641,Ford,Ford 4610,2001,25,45,9492,Good,Synchromesh,Sargodha,350000
+TR-1642,Ford,Ford 6610,2000,26,55,9195,Good,Manual,Faisalabad,350000
+TR-1643,New Holland,NH 55-56,2003,23,55,5242,Good,Manual,Faisalabad,405717
+TR-1644,Ford,Ford 4610,2014,12,75,2791,Good,Manual,Faisalabad,1210750
+TR-1645,John Deere,5105,2022,4,110,1591,Excellent,Power Shuttle,Lahore,2904988
+TR-1646,New Holland,NH 480S,1995,31,50,7791,Good,Synchromesh,Rawalpindi,350000
+TR-1647,Ford,Ford 4610,2002,24,50,7586,Poor,Power Shuttle,Sukkur,350000
+TR-1648,Massey Ferguson,MF 350,2017,9,95,2958,Fair,Manual,Sargodha,1594755
+TR-1649,John Deere,5050D,2017,9,110,2789,Good,Manual,Peshawar,2104622
+TR-1650,John Deere,5303,2025,1,75,1815,Good,Manual,Faisalabad,2015831
+TR-1651,John Deere,5105,1997,29,50,11075,Fair,Manual,Lahore,350000
+TR-1652,New Holland,NH 55-56,1998,28,110,5707,Excellent,Manual,Lahore,1306643
+TR-1653,Ford,Ford 4610,2020,6,85,2221,Fair,Manual,Peshawar,1636726
+TR-1654,Ford,Ford 6610,2019,7,110,3079,Fair,Power Shuttle,Rawalpindi,1674290
+TR-1655,Massey Ferguson,MF 350,2009,17,65,4355,Excellent,Manual,Peshawar,1127162
+TR-1656,Massey Ferguson,MF 385,2000,26,95,8724,Excellent,Manual,Rahim Yar Khan,1418769
+TR-1657,John Deere,5105,2009,17,85,4100,Poor,Manual,Rahim Yar Khan,807859
+TR-1658,Massey Ferguson,MF 260,2025,1,45,778,Good,Power Shuttle,Sukkur,989913
+TR-1659,New Holland,NH 70-56,2015,11,55,1988,Excellent,Power Shuttle,Peshawar,1110719
+TR-1660,Ford,Ford 6610,1997,29,95,5986,Good,Manual,Sukkur,1137482
+TR-1661,John Deere,5105,2019,7,45,2326,Good,Manual,Faisalabad,627238
+TR-1662,Massey Ferguson,MF 350,2015,11,55,5543,Good,Manual,Sukkur,943311
+TR-1663,New Holland,NH 480S,2015,11,65,3286,Fair,Synchromesh,Faisalabad,976272
+TR-1664,New Holland,NH 55-56,2008,18,110,5848,Poor,Manual,Sargodha,1137742
+TR-1665,Massey Ferguson,MF 350,2014,12,50,4797,Good,Manual,Sukkur,557348
+TR-1666,Ford,Ford 4610,2008,18,85,6292,Good,Manual,Rawalpindi,1360938
+TR-1667,Massey Ferguson,MF 350,1998,28,75,9927,Good,Manual,Faisalabad,542341
+TR-1668,John Deere,5105,2006,20,85,4598,Good,Power Shuttle,Rawalpindi,1003636
+TR-1669,Massey Ferguson,MF 240,2011,15,65,5808,Excellent,Manual,Lahore,969331
+TR-1670,New Holland,NH 55-56,2001,25,45,5415,Poor,Manual,Faisalabad,350000
+TR-1671,Massey Ferguson,MF 260,2003,23,75,7470,Fair,Manual,Lahore,596109
+TR-1672,Ford,Ford 6610,1997,29,50,10268,Good,Manual,Multan,350000
+TR-1673,Fiat,Fiat 640,2022,4,65,1592,Good,Synchromesh,Rawalpindi,1369872
+TR-1674,Massey Ferguson,MF 260,2007,19,75,6413,Excellent,Manual,Multan,928584
+TR-1675,Ford,Ford 4610,2009,17,65,4488,Good,Power Shuttle,Faisalabad,1121720
+TR-1676,Ford,Ford 3610,2012,14,110,5811,Good,Power Shuttle,Lahore,1780700
+TR-1677,New Holland,NH 640,2013,13,65,5631,Good,Manual,Faisalabad,880559
+TR-1678,Ford,Ford 6610,1995,31,50,9626,Poor,Manual,Multan,350000
+TR-1679,Ford,Ford 3610,2000,26,95,10345,Good,Manual,Peshawar,1197737
+TR-1680,Ford,Ford 6610,2021,5,55,1553,Good,Power Shuttle,Peshawar,1223672
+TR-1681,Ford,Ford 3610,2021,5,75,1747,Fair,Manual,Faisalabad,1576387
+TR-1682,John Deere,5403,2017,9,110,3336,Excellent,Manual,Sargodha,2732784
+TR-1683,John Deere,5050D,2021,5,50,1782,Good,Manual,Rahim Yar Khan,867322
+TR-1684,New Holland,NH 480S,2021,5,65,2242,Good,Power Shuttle,Multan,1333415
+TR-1685,Massey Ferguson,MF 375,1996,30,110,10359,Good,Manual,Faisalabad,1196618
+TR-1686,Ford,Ford 6610,2018,8,50,2263,Fair,Manual,Lahore,676648
+TR-1687,Massey Ferguson,MF 350,2008,18,95,5500,Good,Manual,Faisalabad,1335126
+TR-1688,Massey Ferguson,MF 350,2000,26,110,10716,Fair,Manual,Peshawar,1229494
+TR-1689,New Holland,NH 480S,2008,18,110,6136,Good,Power Shuttle,Lahore,1903584
+TR-1690,Ford,Ford 4610,1998,28,55,10549,Good,Manual,Rahim Yar Khan,350000
+TR-1691,Ford,Ford 4610,2015,11,85,4629,Fair,Power Shuttle,Faisalabad,1364615
+TR-1692,Fiat,Fiat 640,2002,24,75,6614,Excellent,Manual,Sukkur,688881
+TR-1693,Massey Ferguson,MF 260,2024,2,55,885,Excellent,Manual,Peshawar,1313163
+TR-1694,Massey Ferguson,MF 240,1997,29,45,6894,Good,Manual,Sukkur,350000
+TR-1695,John Deere,5050D,2013,13,75,3466,Good,Manual,Rahim Yar Khan,974333
+TR-1696,Fiat,Fiat 480,2024,2,55,1610,Excellent,Manual,Multan,1619130
+TR-1697,John Deere,5050D,2025,1,65,1017,Good,Manual,Lahore,1138918
+TR-1698,John Deere,5075E,2008,18,75,6625,Good,Manual,Sukkur,811220
+TR-1699,John Deere,5050D,2021,5,75,1608,Good,Manual,Sargodha,1862150
+TR-1700,New Holland,NH 480S,2014,12,50,4841,Poor,Manual,Multan,350000
+TR-1701,New Holland,NH 480S,2011,15,65,5006,Good,Synchromesh,Lahore,798172
+TR-1702,John Deere,5050D,2019,7,45,3984,Fair,Manual,Peshawar,753031
+TR-1703,Fiat,Fiat 780,2002,24,85,10594,Excellent,Manual,Peshawar,920592
+TR-1704,Massey Ferguson,MF 385,2018,8,110,2908,Good,Manual,Peshawar,2460895
+TR-1705,Fiat,Fiat 640,2008,18,95,7845,Fair,Power Shuttle,Rahim Yar Khan,1298762
+TR-1706,Ford,Ford 3610,2020,6,55,2560,Good,Power Shuttle,Sukkur,1138379
+TR-1707,New Holland,NH 640,2000,26,50,9690,Fair,Manual,Peshawar,350000
+TR-1708,Massey Ferguson,MF 385,2017,9,55,3048,Good,Power Shuttle,Rawalpindi,833682
+TR-1709,Massey Ferguson,MF 375,2016,10,45,4019,Excellent,Manual,Peshawar,1226109
+TR-1710,Ford,Ford 4610,2010,16,110,5242,Good,Manual,Faisalabad,1877791
+TR-1711,Ford,Ford 4610,2019,7,45,2769,Good,Power Shuttle,Rahim Yar Khan,1216414
+TR-1712,John Deere,5105,2013,13,75,4822,Fair,Power Shuttle,Lahore,1179211
+TR-1713,New Holland,NH 480S,2008,18,95,6421,Excellent,Manual,Lahore,1855854
+TR-1714,New Holland,NH 480S,2013,13,45,4403,Poor,Power Shuttle,Lahore,350000
+TR-1715,Fiat,Fiat 780,1997,29,55,6804,Poor,Manual,Lahore,350000
+TR-1716,John Deere,5303,2004,22,65,4836,Excellent,Power Shuttle,Faisalabad,658947
+TR-1717,John Deere,5075E,2013,13,65,5676,Good,Manual,Multan,851551
+TR-1718,John Deere,5303,2003,23,75,5014,Fair,Manual,Sargodha,604196
+TR-1719,John Deere,5050D,2022,4,85,1785,Poor,Manual,Rawalpindi,1028337
+TR-1720,New Holland,NH 70-56,2014,12,55,4216,Good,Manual,Faisalabad,559394
+TR-1721,New Holland,NH 640,2007,19,55,3954,Good,Manual,Lahore,655842
+TR-1722,John Deere,5050D,2001,25,45,9801,Good,Manual,Faisalabad,350000
+TR-1723,Fiat,Fiat 480,2008,18,95,6271,Good,Manual,Rahim Yar Khan,1603855
+TR-1724,Massey Ferguson,MF 240,2025,1,55,1109,Good,Manual,Sargodha,1029207
+TR-1725,Massey Ferguson,MF 385,2003,23,50,8398,Fair,Manual,Lahore,350000
+TR-1726,Fiat,Fiat 640,2021,5,85,1835,Excellent,Manual,Rawalpindi,2209604
+TR-1727,John Deere,5075E,2022,4,45,1533,Excellent,Manual,Lahore,1344242
+TR-1728,New Holland,NH 55-56,2017,9,50,3488,Good,Power Shuttle,Sargodha,742880
+TR-1729,Massey Ferguson,MF 385,2019,7,75,1690,Good,Power Shuttle,Rawalpindi,1233218
+TR-1730,Ford,Ford 3610,2022,4,65,1704,Good,Power Shuttle,Sargodha,1391234
+TR-1731,Ford,Ford 3610,2013,13,75,3185,Good,Manual,Rawalpindi,1266174
+TR-1732,Fiat,Fiat 480,2009,17,65,4181,Good,Power Shuttle,Multan,777488
+TR-1733,John Deere,5050D,2014,12,75,4303,Excellent,Manual,Sukkur,1628065
+TR-1734,Massey Ferguson,MF 240,2008,18,55,7677,Good,Manual,Multan,365186
+TR-1735,John Deere,5303,2018,8,50,3126,Poor,Manual,Faisalabad,392159
+TR-1736,Massey Ferguson,MF 385,2000,26,65,5286,Good,Power Shuttle,Faisalabad,350000
+TR-1737,Fiat,Fiat 640,2015,11,45,4920,Good,Manual,Peshawar,478834
+TR-1738,Fiat,Fiat 640,2023,3,50,1132,Good,Manual,Rawalpindi,1019367
+TR-1739,Ford,Ford 6610,1998,28,45,6899,Poor,Manual,Peshawar,350000
+TR-1740,John Deere,5303,2002,24,50,9854,Excellent,Power Shuttle,Peshawar,350000
+TR-1741,Ford,Ford 4610,2011,15,50,4513,Good,Manual,Lahore,610311
+TR-1742,John Deere,5105,2024,2,75,1944,Fair,Manual,Sukkur,1458193
+TR-1743,Ford,Ford 4610,2003,23,65,5570,Good,Manual,Rahim Yar Khan,551415
+TR-1744,New Holland,NH 640,1995,31,65,9628,Excellent,Manual,Rahim Yar Khan,350000
+TR-1745,New Holland,NH 480S,2018,8,95,2896,Good,Manual,Lahore,1996052
+TR-1746,New Holland,NH 55-56,2014,12,50,2287,Excellent,Manual,Lahore,818055
+TR-1747,New Holland,NH 480S,2019,7,55,2287,Good,Power Shuttle,Multan,711915
+TR-1748,Massey Ferguson,MF 260,2008,18,55,4564,Fair,Manual,Rahim Yar Khan,352936
+TR-1749,New Holland,NH 70-56,2005,21,45,8348,Excellent,Manual,Rawalpindi,350000
+TR-1750,Fiat,Fiat 640,2015,11,45,4778,Fair,Manual,Sargodha,356787
+TR-1751,Fiat,Fiat 640,1997,29,75,11708,Excellent,Manual,Peshawar,373158
+TR-1752,Massey Ferguson,MF 385,2003,23,50,7560,Fair,Manual,Faisalabad,350000
+TR-1753,New Holland,NH 480S,2021,5,45,1372,Good,Manual,Peshawar,994558
+TR-1754,New Holland,NH 480S,2008,18,45,5137,Excellent,Manual,Peshawar,350000
+TR-1755,New Holland,NH 640,2024,2,85,985,Excellent,Power Shuttle,Sargodha,2557909
+TR-1756,Ford,Ford 3610,2003,23,50,7952,Poor,Manual,Multan,350000
+TR-1757,John Deere,5403,1998,28,110,9836,Excellent,Manual,Rahim Yar Khan,1557004
+TR-1758,Ford,Ford 3610,2021,5,75,1409,Excellent,Power Shuttle,Peshawar,2049193
+TR-1759,John Deere,5105,1998,28,45,11104,Good,Manual,Sukkur,350000
+TR-1760,New Holland,NH 70-56,2022,4,75,980,Good,Power Shuttle,Lahore,1622651
+TR-1761,New Holland,NH 480S,2002,24,65,9050,Good,Manual,Sukkur,350000
+TR-1762,Ford,Ford 6610,1996,30,75,6361,Excellent,Manual,Sukkur,791140
+TR-1763,Ford,Ford 6610,2003,23,110,8426,Good,Power Shuttle,Rahim Yar Khan,1639173
+TR-1764,John Deere,5303,2023,3,55,2377,Excellent,Manual,Rawalpindi,1205012
+TR-1765,Fiat,Fiat 780,2008,18,110,6483,Excellent,Manual,Multan,2318331
+TR-1766,John Deere,5105,2016,10,55,3931,Good,Power Shuttle,Peshawar,1002502
+TR-1767,Ford,Ford 6610,2003,23,75,8159,Fair,Manual,Peshawar,563332
+TR-1768,Ford,Ford 6610,2018,8,55,3337,Excellent,Manual,Peshawar,1282180
+TR-1769,Massey Ferguson,MF 350,2025,1,65,482,Good,Manual,Lahore,1198413
+TR-1770,Ford,Ford 3610,2025,1,50,1461,Good,Power Shuttle,Sargodha,778186
+TR-1771,Massey Ferguson,MF 375,2017,9,55,2704,Poor,Synchromesh,Rawalpindi,451583
+TR-1772,Fiat,Fiat 780,2010,16,55,6472,Poor,Manual,Sargodha,350000
+TR-1773,John Deere,5075E,2023,3,75,1116,Fair,Manual,Faisalabad,1562467
+TR-1774,John Deere,5403,2024,2,65,2074,Excellent,Synchromesh,Multan,1601911
+TR-1775,Massey Ferguson,MF 240,2011,15,95,3751,Excellent,Manual,Rawalpindi,1818820
+TR-1776,John Deere,5403,2010,16,95,6382,Good,Manual,Rawalpindi,1572560
+TR-1777,Ford,Ford 6610,2024,2,95,1720,Good,Power Shuttle,Peshawar,2185352
+TR-1778,New Holland,NH 55-56,2006,20,95,9129,Good,Power Shuttle,Sargodha,1255686
+TR-1779,Massey Ferguson,MF 385,1997,29,50,11292,Fair,Power Shuttle,Lahore,350000
+TR-1780,John Deere,5075E,2005,21,110,6571,Fair,Manual,Faisalabad,1522922
+TR-1781,Massey Ferguson,MF 350,2008,18,75,4992,Fair,Manual,Peshawar,926032
+TR-1782,Massey Ferguson,MF 375,2012,14,75,3044,Good,Manual,Peshawar,1202860
+TR-1783,New Holland,NH 640,2015,11,85,5156,Good,Manual,Peshawar,1800832
+TR-1784,Ford,Ford 4610,2025,1,65,614,Good,Manual,Sargodha,1647144
+TR-1785,Massey Ferguson,MF 350,2015,11,95,3795,Excellent,Power Shuttle,Rawalpindi,2395390
+TR-1786,John Deere,5403,1999,27,50,10288,Fair,Manual,Multan,350000
+TR-1787,Fiat,Fiat 480,2010,16,65,4517,Excellent,Power Shuttle,Rawalpindi,887032
+TR-1788,Massey Ferguson,MF 385,2014,12,95,2386,Good,Manual,Rahim Yar Khan,1699552
+TR-1789,Massey Ferguson,MF 375,1999,27,50,8629,Good,Manual,Multan,350000
+TR-1790,New Holland,NH 480S,1997,29,65,11541,Good,Manual,Peshawar,350000
+TR-1791,Ford,Ford 6610,2006,20,75,5349,Fair,Manual,Multan,754713
+TR-1792,Fiat,Fiat 780,1995,31,75,8771,Good,Manual,Rawalpindi,644400
+TR-1793,John Deere,5105,2015,11,110,2248,Fair,Synchromesh,Lahore,1863577
+TR-1794,Fiat,Fiat 640,2023,3,45,1657,Good,Power Shuttle,Peshawar,887926
+TR-1795,John Deere,5105,2003,23,110,4808,Good,Manual,Multan,1642388
+TR-1796,Ford,Ford 4610,2023,3,55,1460,Fair,Manual,Rahim Yar Khan,1155073
+TR-1797,John Deere,5050D,2003,23,110,5712,Good,Synchromesh,Sargodha,1746601
+TR-1798,New Holland,NH 480S,1998,28,95,7784,Poor,Manual,Lahore,733204
+TR-1799,New Holland,NH 70-56,1997,29,85,10095,Excellent,Manual,Lahore,715407
+TR-1800,New Holland,NH 640,2011,15,65,5144,Good,Manual,Lahore,766090
+TR-1801,New Holland,NH 480S,1996,30,85,11731,Good,Synchromesh,Multan,494478
+TR-1802,Fiat,Fiat 640,2018,8,45,2575,Fair,Manual,Lahore,532861
+TR-1803,Ford,Ford 6610,1995,31,55,8139,Excellent,Manual,Rawalpindi,350000
+TR-1804,John Deere,5403,2002,24,65,8081,Fair,Synchromesh,Lahore,374451
+TR-1805,John Deere,5105,2007,19,50,5328,Good,Manual,Rahim Yar Khan,361938
+TR-1806,New Holland,NH 55-56,2017,9,95,2915,Good,Manual,Peshawar,2127091
+TR-1807,New Holland,NH 480S,2009,17,55,4827,Good,Manual,Peshawar,350000
+TR-1808,Massey Ferguson,MF 240,2002,24,75,5600,Good,Power Shuttle,Faisalabad,569380
+TR-1809,Ford,Ford 4610,2006,20,45,3623,Good,Manual,Rahim Yar Khan,350000
+TR-1810,Fiat,Fiat 480,2016,10,55,2313,Fair,Synchromesh,Multan,734260
+TR-1811,John Deere,5105,2006,20,95,5339,Good,Manual,Lahore,1401635
+TR-1812,Massey Ferguson,MF 385,2008,18,110,6848,Good,Manual,Lahore,2026858
+TR-1813,Massey Ferguson,MF 385,2009,17,55,5411,Good,Synchromesh,Rawalpindi,377341
+TR-1814,John Deere,5403,2009,17,110,5617,Excellent,Manual,Sargodha,2149722
+TR-1815,Fiat,Fiat 640,2003,23,95,5676,Excellent,Manual,Lahore,1353459
+TR-1816,Massey Ferguson,MF 240,2013,13,75,2660,Good,Manual,Sukkur,948163
+TR-1817,Massey Ferguson,MF 385,2020,6,65,2783,Good,Manual,Rahim Yar Khan,1333177
+TR-1818,Ford,Ford 3610,2014,12,50,3622,Excellent,Manual,Multan,692690
+TR-1819,Fiat,Fiat 640,2023,3,75,1136,Good,Manual,Peshawar,1613024
+TR-1820,Massey Ferguson,MF 375,2016,10,110,3036,Good,Manual,Faisalabad,2117446
+TR-1821,Fiat,Fiat 480,2002,24,110,7179,Good,Power Shuttle,Lahore,1559652
+TR-1822,John Deere,5075E,2015,11,50,5831,Good,Manual,Faisalabad,547754
+TR-1823,New Holland,NH 640,2013,13,65,3831,Excellent,Synchromesh,Lahore,1218924
+TR-1824,Massey Ferguson,MF 385,2000,26,55,6735,Fair,Manual,Multan,350000
+TR-1825,Ford,Ford 3610,2014,12,50,3292,Fair,Manual,Sargodha,493146
+TR-1826,John Deere,5105,2019,7,45,2917,Fair,Manual,Rahim Yar Khan,569499
+TR-1827,Fiat,Fiat 480,2023,3,45,2077,Excellent,Manual,Peshawar,1184002
+TR-1828,John Deere,5105,2013,13,95,4777,Fair,Manual,Multan,1371214
+TR-1829,Massey Ferguson,MF 260,1998,28,75,7531,Fair,Power Shuttle,Faisalabad,561247
+TR-1830,Fiat,Fiat 480,2017,9,110,2720,Fair,Synchromesh,Lahore,1881551
+TR-1831,New Holland,NH 480S,2001,25,65,7549,Excellent,Synchromesh,Faisalabad,661323
+TR-1832,John Deere,5105,2022,4,95,1498,Good,Manual,Rahim Yar Khan,2264106
+TR-1833,Massey Ferguson,MF 240,2022,4,75,1862,Fair,Power Shuttle,Sukkur,1175445
+TR-1834,Ford,Ford 4610,1998,28,75,8193,Good,Manual,Peshawar,408365
+TR-1835,Fiat,Fiat 780,2016,10,95,3118,Good,Manual,Multan,1871015
+TR-1836,John Deere,5075E,2006,20,85,5572,Good,Power Shuttle,Faisalabad,1271686
+TR-1837,John Deere,5403,2007,19,75,5241,Good,Manual,Faisalabad,1230556
+TR-1838,New Holland,NH 640,1997,29,85,9513,Excellent,Manual,Rahim Yar Khan,725619
+TR-1839,New Holland,NH 70-56,2016,10,45,2883,Good,Manual,Sukkur,640043
+TR-1840,Ford,Ford 6610,2006,20,45,4159,Excellent,Manual,Lahore,350000
+TR-1841,Ford,Ford 6610,1996,30,75,6161,Good,Power Shuttle,Sukkur,423910
+TR-1842,Massey Ferguson,MF 260,2018,8,45,2943,Good,Manual,Faisalabad,967469
+TR-1843,Massey Ferguson,MF 240,1996,30,65,8494,Good,Synchromesh,Rahim Yar Khan,350000
+TR-1844,Ford,Ford 4610,2021,5,85,1506,Excellent,Manual,Lahore,2374935
+TR-1845,Ford,Ford 6610,2017,9,85,3907,Good,Manual,Sukkur,1761626
+TR-1846,Fiat,Fiat 640,2003,23,75,4911,Fair,Manual,Peshawar,751312
+TR-1847,New Holland,NH 480S,1995,31,45,9009,Excellent,Manual,Sukkur,350000
+TR-1848,Massey Ferguson,MF 260,2002,24,50,5339,Excellent,Manual,Peshawar,350000
+TR-1849,New Holland,NH 480S,2017,9,110,3571,Excellent,Power Shuttle,Sukkur,2704876
+TR-1850,New Holland,NH 55-56,2000,26,95,5296,Fair,Power Shuttle,Sargodha,804281
+TR-1851,Ford,Ford 3610,2000,26,95,9780,Good,Synchromesh,Lahore,916219
+TR-1852,Fiat,Fiat 780,2016,10,85,2743,Good,Power Shuttle,Sukkur,1417644
+TR-1853,John Deere,5403,2019,7,75,3843,Excellent,Power Shuttle,Sargodha,1723381
+TR-1854,Fiat,Fiat 640,2012,14,75,5526,Good,Manual,Multan,1208833
+TR-1855,Fiat,Fiat 480,2011,15,65,4566,Fair,Power Shuttle,Rahim Yar Khan,680232
+TR-1856,New Holland,NH 55-56,2023,3,55,825,Fair,Manual,Sukkur,1005855
+TR-1857,Fiat,Fiat 480,2006,20,110,6458,Good,Manual,Peshawar,1938361
+TR-1858,Massey Ferguson,MF 240,2000,26,55,7319,Excellent,Manual,Lahore,350000
+TR-1859,New Holland,NH 640,2020,6,85,2396,Excellent,Manual,Peshawar,2604125
+TR-1860,Massey Ferguson,MF 350,2021,5,95,955,Excellent,Manual,Sargodha,2698753
+TR-1861,John Deere,5303,2002,24,65,7061,Good,Synchromesh,Sargodha,409546
+TR-1862,New Holland,NH 70-56,2013,13,65,3671,Excellent,Manual,Multan,1142393
+TR-1863,John Deere,5303,2022,4,65,2123,Good,Manual,Peshawar,1261935
+TR-1864,New Holland,NH 640,2004,22,85,5012,Good,Manual,Rawalpindi,1055962
+TR-1865,Ford,Ford 3610,1995,31,55,11844,Fair,Manual,Rahim Yar Khan,350000
+TR-1866,Fiat,Fiat 640,2019,7,95,1476,Good,Manual,Peshawar,2226224
+TR-1867,Ford,Ford 3610,2023,3,65,2203,Fair,Manual,Rawalpindi,827570
+TR-1868,John Deere,5075E,2007,19,95,7932,Fair,Manual,Lahore,1125826
+TR-1869,Fiat,Fiat 480,2011,15,45,6226,Excellent,Manual,Rahim Yar Khan,350000
+TR-1870,New Holland,NH 640,1997,29,75,10408,Fair,Power Shuttle,Peshawar,350000
+TR-1871,Fiat,Fiat 480,2002,24,75,10084,Good,Power Shuttle,Multan,557917
+TR-1872,Massey Ferguson,MF 260,2008,18,95,3132,Good,Manual,Lahore,1806863
+TR-1873,Fiat,Fiat 780,1997,29,50,9426,Good,Manual,Rahim Yar Khan,350000
+TR-1874,Massey Ferguson,MF 350,2010,16,50,5496,Poor,Manual,Peshawar,350819
+TR-1875,Fiat,Fiat 640,2007,19,85,8501,Good,Power Shuttle,Peshawar,1316545
+TR-1876,Massey Ferguson,MF 375,2014,12,85,4925,Good,Manual,Rahim Yar Khan,1160360
+TR-1877,John Deere,5105,2018,8,75,3248,Fair,Manual,Rawalpindi,1099181
+TR-1878,Ford,Ford 4610,2011,15,45,5572,Excellent,Power Shuttle,Lahore,706906
+TR-1879,New Holland,NH 480S,2007,19,110,6397,Good,Manual,Multan,1601828
+TR-1880,Fiat,Fiat 780,2023,3,55,2069,Fair,Manual,Multan,1110965
+TR-1881,Ford,Ford 3610,2000,26,55,10029,Fair,Manual,Lahore,350000
+TR-1882,New Holland,NH 480S,2011,15,85,3818,Poor,Synchromesh,Lahore,830139
+TR-1883,New Holland,NH 55-56,2008,18,45,6471,Poor,Power Shuttle,Sargodha,350000
+TR-1884,Massey Ferguson,MF 385,2011,15,85,4488,Excellent,Power Shuttle,Faisalabad,1720878
+TR-1885,John Deere,5303,2024,2,110,1002,Fair,Manual,Peshawar,2001299
+TR-1886,John Deere,5403,2002,24,55,9164,Good,Manual,Rawalpindi,350000
+TR-1887,Ford,Ford 4610,2005,21,95,8143,Good,Synchromesh,Lahore,1363444
+TR-1888,John Deere,5105,2014,12,85,5687,Excellent,Synchromesh,Lahore,1831473
+TR-1889,Fiat,Fiat 780,2022,4,65,1391,Good,Manual,Faisalabad,1476518
+TR-1890,John Deere,5075E,1995,31,95,11123,Poor,Power Shuttle,Faisalabad,423211
+TR-1891,Ford,Ford 4610,2020,6,110,2110,Fair,Manual,Rahim Yar Khan,2034555
+TR-1892,John Deere,5403,2001,25,110,9441,Good,Manual,Sukkur,1502356
+TR-1893,Fiat,Fiat 480,2015,11,85,4576,Excellent,Manual,Multan,1589105
+TR-1894,Massey Ferguson,MF 240,2015,11,75,5497,Good,Manual,Rawalpindi,1217839
+TR-1895,Ford,Ford 6610,2011,15,85,3463,Fair,Synchromesh,Rahim Yar Khan,1010983
+TR-1896,Massey Ferguson,MF 240,2024,2,75,764,Fair,Manual,Lahore,1309826
+TR-1897,Massey Ferguson,MF 240,2004,22,110,7401,Good,Manual,Peshawar,1577512
+TR-1898,Massey Ferguson,MF 375,2005,21,45,6001,Excellent,Synchromesh,Faisalabad,350000
+TR-1899,New Holland,NH 640,2016,10,110,3955,Good,Synchromesh,Sargodha,2146656
+TR-1900,New Holland,NH 480S,2024,2,55,862,Good,Manual,Multan,1305828
+TR-1901,Massey Ferguson,MF 385,2003,23,95,7464,Fair,Manual,Rahim Yar Khan,989771
+TR-1902,Ford,Ford 3610,2003,23,95,8366,Good,Manual,Sargodha,1097652
+TR-1903,Fiat,Fiat 480,2018,8,50,3777,Good,Manual,Multan,781622
+TR-1904,Fiat,Fiat 640,1999,27,50,8887,Good,Synchromesh,Sukkur,350000
+TR-1905,John Deere,5403,2011,15,110,4846,Excellent,Synchromesh,Sukkur,2429737
+TR-1906,Ford,Ford 3610,2003,23,55,6814,Poor,Manual,Sargodha,350000
+TR-1907,New Holland,NH 70-56,2011,15,50,3649,Good,Manual,Faisalabad,711139
+TR-1908,Massey Ferguson,MF 375,2018,8,95,3760,Good,Manual,Rahim Yar Khan,2023840
+TR-1909,John Deere,5075E,2015,11,85,3825,Good,Synchromesh,Rahim Yar Khan,1284521
+TR-1910,Fiat,Fiat 640,2013,13,45,5422,Good,Manual,Sukkur,499259
+TR-1911,New Holland,NH 70-56,2021,5,45,2267,Good,Manual,Multan,773278
+TR-1912,New Holland,NH 640,2001,25,55,4644,Fair,Manual,Sargodha,361508
+TR-1913,Massey Ferguson,MF 375,2017,9,110,3142,Good,Manual,Faisalabad,2357760
+TR-1914,Fiat,Fiat 640,2003,23,50,5400,Good,Manual,Lahore,350000
+TR-1915,Ford,Ford 3610,2001,25,85,8384,Excellent,Manual,Rahim Yar Khan,1151060
+TR-1916,New Holland,NH 640,2007,19,45,4861,Good,Synchromesh,Peshawar,350000
+TR-1917,Massey Ferguson,MF 375,2005,21,45,6371,Excellent,Synchromesh,Lahore,350000
+TR-1918,Ford,Ford 4610,2008,18,65,7704,Good,Power Shuttle,Faisalabad,828899
+TR-1919,Fiat,Fiat 640,2013,13,110,6216,Fair,Manual,Sukkur,1608743
+TR-1920,New Holland,NH 640,2005,21,65,8239,Fair,Manual,Peshawar,615606
+TR-1921,Ford,Ford 6610,2007,19,95,5238,Good,Manual,Rahim Yar Khan,1422765
+TR-1922,Ford,Ford 4610,2025,1,45,1363,Good,Manual,Rahim Yar Khan,1275449
+TR-1923,Ford,Ford 4610,2008,18,55,6899,Excellent,Synchromesh,Sargodha,630299
+TR-1924,New Holland,NH 480S,2007,19,75,7306,Good,Manual,Peshawar,1056528
+TR-1925,New Holland,NH 55-56,1995,31,75,10872,Fair,Manual,Lahore,350000
+TR-1926,John Deere,5105,2002,24,85,6204,Excellent,Synchromesh,Sukkur,1205869
+TR-1927,Fiat,Fiat 780,2006,20,45,7082,Good,Synchromesh,Sargodha,350000
+TR-1928,Massey Ferguson,MF 385,2013,13,45,3469,Fair,Manual,Rawalpindi,375127
+TR-1929,Ford,Ford 4610,2006,20,95,8186,Fair,Manual,Lahore,903624
+TR-1930,John Deere,5403,2002,24,45,8913,Excellent,Manual,Lahore,350000
+TR-1931,Massey Ferguson,MF 260,2002,24,55,6678,Good,Manual,Rawalpindi,350000
+TR-1932,John Deere,5403,2023,3,65,1369,Excellent,Manual,Faisalabad,1882233
+TR-1933,New Holland,NH 480S,2015,11,45,4674,Excellent,Manual,Peshawar,645343
+TR-1934,Ford,Ford 3610,2007,19,45,4541,Fair,Synchromesh,Peshawar,350000
+TR-1935,Massey Ferguson,MF 350,2006,20,95,4752,Fair,Manual,Faisalabad,1102025
+TR-1936,Massey Ferguson,MF 240,2023,3,110,1893,Fair,Manual,Rahim Yar Khan,2198970
+TR-1937,Massey Ferguson,MF 260,2010,16,50,6302,Excellent,Manual,Multan,523291
+TR-1938,Massey Ferguson,MF 240,1995,31,110,6619,Fair,Manual,Sargodha,1034432
+TR-1939,Massey Ferguson,MF 385,2007,19,95,6907,Good,Power Shuttle,Multan,1330857
+TR-1940,John Deere,5050D,2020,6,110,3265,Good,Manual,Rahim Yar Khan,2603436
+TR-1941,Ford,Ford 6610,2001,25,95,7250,Good,Manual,Peshawar,1324908
+TR-1942,New Holland,NH 70-56,2022,4,55,2652,Excellent,Manual,Multan,1379623
+TR-1943,New Holland,NH 640,2020,6,85,1775,Fair,Power Shuttle,Lahore,1392584
+TR-1944,New Holland,NH 480S,1999,27,45,10513,Good,Manual,Lahore,350000
+TR-1945,New Holland,NH 55-56,2002,24,95,8251,Excellent,Power Shuttle,Rawalpindi,1249134
+TR-1946,John Deere,5403,2019,7,95,2497,Excellent,Manual,Rawalpindi,2036977
+TR-1947,Fiat,Fiat 780,2021,5,50,1543,Excellent,Manual,Rahim Yar Khan,1038310
+TR-1948,Ford,Ford 4610,2008,18,95,8486,Excellent,Manual,Rahim Yar Khan,1789506
+TR-1949,Massey Ferguson,MF 350,2017,9,75,4521,Good,Synchromesh,Sukkur,1394625
+TR-1950,Fiat,Fiat 480,2024,2,85,975,Fair,Synchromesh,Rahim Yar Khan,1895092
+TR-1951,New Holland,NH 480S,2007,19,45,7601,Excellent,Manual,Lahore,350000
+TR-1952,Fiat,Fiat 640,2009,17,45,4469,Excellent,Manual,Multan,350000
+TR-1953,Ford,Ford 3610,2017,9,50,4221,Good,Manual,Sargodha,941100
+TR-1954,Massey Ferguson,MF 385,2011,15,55,5573,Fair,Manual,Sukkur,350000
+TR-1955,Massey Ferguson,MF 260,2009,17,45,4606,Good,Manual,Sukkur,350000
+TR-1956,Ford,Ford 6610,2014,12,75,2740,Good,Synchromesh,Peshawar,1393476
+TR-1957,Ford,Ford 3610,2012,14,45,4355,Good,Synchromesh,Sukkur,400361
+TR-1958,New Holland,NH 480S,2012,14,75,3177,Good,Manual,Rahim Yar Khan,1171470
+TR-1959,Massey Ferguson,MF 385,1996,30,85,8743,Excellent,Manual,Rahim Yar Khan,603938
+TR-1960,Fiat,Fiat 640,1998,28,85,5448,Fair,Power Shuttle,Lahore,655396
+TR-1961,John Deere,5403,2024,2,65,1335,Good,Power Shuttle,Sargodha,1393771
+TR-1962,John Deere,5105,1995,31,65,5578,Good,Manual,Lahore,350000
+TR-1963,Ford,Ford 3610,2025,1,75,390,Fair,Manual,Sargodha,1320301
+TR-1964,New Holland,NH 640,1998,28,55,9414,Good,Manual,Lahore,350000
+TR-1965,John Deere,5403,2012,14,45,5430,Excellent,Manual,Multan,860736
+TR-1966,Massey Ferguson,MF 240,1999,27,95,10396,Good,Manual,Peshawar,940319
+TR-1967,Ford,Ford 6610,2013,13,45,5886,Excellent,Manual,Rahim Yar Khan,518335
+TR-1968,Fiat,Fiat 640,2009,17,65,6393,Excellent,Manual,Faisalabad,880471
+TR-1969,Ford,Ford 3610,2022,4,110,2094,Good,Manual,Faisalabad,2564769
+TR-1970,Fiat,Fiat 640,2002,24,95,10331,Fair,Manual,Peshawar,968206
+TR-1971,Ford,Ford 3610,2014,12,75,3705,Poor,Manual,Rahim Yar Khan,790806
+TR-1972,Ford,Ford 3610,2011,15,95,6155,Good,Power Shuttle,Sukkur,1649572
+TR-1973,Ford,Ford 4610,1995,31,110,12012,Excellent,Power Shuttle,Rahim Yar Khan,1377233
+TR-1974,Fiat,Fiat 780,2006,20,45,6512,Excellent,Manual,Rahim Yar Khan,350000
+TR-1975,Fiat,Fiat 480,2020,6,45,2394,Fair,Manual,Peshawar,629597
+TR-1976,Ford,Ford 3610,2013,13,55,6036,Good,Synchromesh,Rahim Yar Khan,427606
+TR-1977,John Deere,5050D,2009,17,50,7627,Good,Manual,Sukkur,765187
+TR-1978,New Holland,NH 55-56,2003,23,95,9664,Fair,Manual,Sargodha,1043412
+TR-1979,New Holland,NH 55-56,2001,25,65,10136,Fair,Manual,Peshawar,350000
+TR-1980,New Holland,NH 70-56,1996,30,110,10396,Fair,Manual,Multan,1022855
+TR-1981,Fiat,Fiat 640,2025,1,110,1024,Excellent,Manual,Faisalabad,2985262
+TR-1982,Fiat,Fiat 780,2023,3,110,1479,Fair,Synchromesh,Peshawar,2014947
+TR-1983,John Deere,5105,2003,23,65,8808,Fair,Manual,Rawalpindi,350000
+TR-1984,New Holland,NH 70-56,2004,22,50,9970,Good,Manual,Faisalabad,350000
+TR-1985,New Holland,NH 640,1996,30,45,7803,Good,Synchromesh,Faisalabad,350000
+TR-1986,Ford,Ford 6610,2013,13,55,3182,Good,Manual,Sukkur,800533
+TR-1987,Fiat,Fiat 640,2005,21,55,7460,Poor,Manual,Lahore,350000
+TR-1988,New Holland,NH 55-56,2007,19,65,3690,Excellent,Manual,Rahim Yar Khan,708723
+TR-1989,John Deere,5303,2004,22,55,9280,Good,Manual,Rahim Yar Khan,350000
+TR-1990,John Deere,5403,2008,18,110,4006,Excellent,Manual,Rahim Yar Khan,2097498
+TR-1991,New Holland,NH 480S,2012,14,85,3816,Fair,Manual,Lahore,1211615
+TR-1992,Fiat,Fiat 640,2013,13,50,3939,Excellent,Manual,Sukkur,603146
+TR-1993,John Deere,5403,2016,10,45,3432,Excellent,Manual,Peshawar,890238
+TR-1994,Ford,Ford 6610,2003,23,85,8941,Good,Manual,Multan,684146
+TR-1995,John Deere,5050D,2019,7,50,1970,Fair,Manual,Multan,603762
+TR-1996,Massey Ferguson,MF 260,2001,25,75,8361,Excellent,Manual,Sukkur,549915
+TR-1997,Massey Ferguson,MF 260,2022,4,95,2132,Excellent,Manual,Rawalpindi,2632227
+TR-1998,Fiat,Fiat 480,1997,29,65,5662,Fair,Manual,Multan,350000
+TR-1999,New Holland,NH 55-56,2014,12,110,3104,Good,Synchromesh,Sukkur,2205535
+TR-2000,Fiat,Fiat 640,2000,26,55,6396,Fair,Manual,Peshawar,350000
+TR-2001,Fiat,Fiat 640,2021,5,75,1822,Excellent,Manual,Multan,1444088
+TR-2002,Fiat,Fiat 640,2015,11,55,3247,Good,Power Shuttle,Rahim Yar Khan,837100
+TR-2003,Fiat,Fiat 640,1996,30,85,7297,Excellent,Manual,Sargodha,940502
+TR-2004,Ford,Ford 4610,2023,3,45,1224,Excellent,Manual,Sukkur,1648459
+TR-2005,Ford,Ford 6610,2000,26,45,8501,Good,Power Shuttle,Faisalabad,350000
+TR-2006,John Deere,5403,1997,29,45,6674,Good,Power Shuttle,Multan,350000
+TR-2007,Massey Ferguson,MF 240,2010,16,110,6140,Fair,Manual,Multan,1588750
+TR-2008,Fiat,Fiat 780,2024,2,55,1918,Good,Manual,Lahore,1217806
+TR-2009,John Deere,5075E,2002,24,75,6241,Good,Manual,Rawalpindi,892691
+TR-2010,Massey Ferguson,MF 375,1996,30,45,12401,Good,Power Shuttle,Sargodha,350000
+TR-2011,New Holland,NH 640,2011,15,75,5338,Poor,Manual,Peshawar,649561
+TR-2012,Ford,Ford 6610,2003,23,55,7810,Good,Manual,Lahore,354281
+TR-2013,Massey Ferguson,MF 260,2024,2,110,1853,Good,Power Shuttle,Rahim Yar Khan,2678459
+TR-2014,New Holland,NH 55-56,2006,20,85,4110,Good,Manual,Faisalabad,1337531
+TR-2015,Massey Ferguson,MF 260,1997,29,110,7104,Good,Power Shuttle,Rawalpindi,1272955
+TR-2016,Ford,Ford 4610,2005,21,75,7144,Good,Manual,Lahore,1012332
+TR-2017,Ford,Ford 4610,1995,31,110,10134,Fair,Manual,Sukkur,762731
+TR-2018,John Deere,5105,2017,9,110,3731,Good,Manual,Multan,2045464
+TR-2019,Fiat,Fiat 480,2007,19,85,7186,Fair,Power Shuttle,Multan,1083252
+TR-2020,Massey Ferguson,MF 260,2009,17,55,3316,Excellent,Manual,Rawalpindi,673634
+TR-2021,Massey Ferguson,MF 240,2020,6,55,3516,Good,Manual,Multan,1190382
+TR-2022,New Holland,NH 480S,1999,27,65,10359,Fair,Manual,Sukkur,350000
+TR-2023,Ford,Ford 4610,2015,11,110,2630,Excellent,Power Shuttle,Lahore,2657392
+TR-2024,Massey Ferguson,MF 240,2024,2,55,914,Poor,Synchromesh,Lahore,643252
+TR-2025,Ford,Ford 6610,2011,15,55,5223,Good,Manual,Multan,617629
+TR-2026,Massey Ferguson,MF 240,2025,1,50,981,Fair,Manual,Multan,1115620
+TR-2027,John Deere,5075E,2025,1,45,1527,Good,Synchromesh,Rahim Yar Khan,1065595
+TR-2028,Fiat,Fiat 780,2019,7,65,2634,Good,Manual,Faisalabad,1372801
+TR-2029,Massey Ferguson,MF 375,2017,9,95,3630,Excellent,Manual,Peshawar,2416447
+TR-2030,Ford,Ford 3610,2018,8,65,1648,Good,Manual,Rawalpindi,1088373
+TR-2031,John Deere,5050D,2019,7,65,2929,Excellent,Power Shuttle,Lahore,1673561
+TR-2032,Massey Ferguson,MF 350,2000,26,95,6530,Excellent,Manual,Rawalpindi,1271988
+TR-2033,New Holland,NH 480S,2022,4,50,1511,Excellent,Manual,Rahim Yar Khan,1210064
+TR-2034,Fiat,Fiat 640,2015,11,110,5606,Good,Manual,Lahore,2485564
+TR-2035,Massey Ferguson,MF 350,2016,10,85,4620,Fair,Manual,Rahim Yar Khan,1356236
+TR-2036,John Deere,5105,2005,21,55,6583,Excellent,Manual,Rahim Yar Khan,350000
+TR-2037,New Holland,NH 70-56,2012,14,45,2988,Excellent,Manual,Sargodha,551832
+TR-2038,John Deere,5050D,1998,28,75,10073,Good,Manual,Multan,469397
+TR-2039,John Deere,5403,1997,29,110,7380,Excellent,Manual,Sukkur,1904656
+TR-2040,New Holland,NH 480S,2007,19,95,3427,Excellent,Manual,Sargodha,1769416
+TR-2041,John Deere,5403,2017,9,85,2016,Excellent,Power Shuttle,Peshawar,2425151
+TR-2042,New Holland,NH 70-56,2003,23,110,8561,Fair,Power Shuttle,Rawalpindi,1113660
+TR-2043,Massey Ferguson,MF 385,2015,11,95,4053,Fair,Power Shuttle,Sukkur,1451481
+TR-2044,New Holland,NH 480S,2000,26,55,9708,Good,Manual,Rawalpindi,350000
+TR-2045,New Holland,NH 55-56,2020,6,50,1119,Good,Manual,Multan,888990
+TR-2046,Fiat,Fiat 640,2024,2,110,1282,Good,Manual,Sukkur,2569801
+TR-2047,New Holland,NH 70-56,2022,4,95,1898,Good,Synchromesh,Sargodha,2059833
+TR-2048,New Holland,NH 640,2006,20,55,8901,Good,Power Shuttle,Rawalpindi,601010
+TR-2049,Massey Ferguson,MF 350,1996,30,55,10283,Good,Power Shuttle,Sargodha,350000
+TR-2050,Fiat,Fiat 780,1997,29,50,11255,Good,Manual,Multan,350000
+TR-2051,Ford,Ford 4610,1997,29,65,10657,Excellent,Manual,Sukkur,350000
+TR-2052,Massey Ferguson,MF 350,2022,4,110,1033,Good,Manual,Sukkur,2452020
+TR-2053,Massey Ferguson,MF 375,2006,20,110,6415,Fair,Manual,Lahore,1492037
+TR-2054,Ford,Ford 4610,2009,17,65,3266,Good,Manual,Rahim Yar Khan,856032
+TR-2055,New Holland,NH 640,2003,23,45,9565,Fair,Synchromesh,Rahim Yar Khan,350000
+TR-2056,John Deere,5403,2025,1,45,1811,Poor,Manual,Sargodha,680408
+TR-2057,Fiat,Fiat 780,2017,9,65,3224,Excellent,Manual,Sukkur,1566360
+TR-2058,John Deere,5303,2002,24,85,4410,Good,Manual,Rawalpindi,955743
+TR-2059,Ford,Ford 6610,2005,21,75,5907,Good,Synchromesh,Sargodha,723296
+TR-2060,Massey Ferguson,MF 375,2010,16,55,2882,Poor,Manual,Sargodha,350000
+TR-2061,Massey Ferguson,MF 350,2020,6,75,2761,Poor,Manual,Faisalabad,960707
+TR-2062,Fiat,Fiat 780,2021,5,55,2675,Good,Synchromesh,Peshawar,1434961
+TR-2063,Massey Ferguson,MF 260,2019,7,65,3850,Excellent,Manual,Sukkur,1302780
+TR-2064,Massey Ferguson,MF 260,2016,10,45,4123,Fair,Manual,Rahim Yar Khan,622460
+TR-2065,Fiat,Fiat 480,1998,28,85,8136,Excellent,Manual,Sukkur,769951
+TR-2066,Fiat,Fiat 640,2022,4,45,1295,Fair,Manual,Multan,683576
+TR-2067,Ford,Ford 4610,1995,31,75,5264,Fair,Power Shuttle,Sargodha,430622
+TR-2068,Massey Ferguson,MF 375,2018,8,45,3752,Good,Power Shuttle,Faisalabad,670431
+TR-2069,Massey Ferguson,MF 260,2001,25,65,9396,Good,Manual,Faisalabad,396298
+TR-2070,Ford,Ford 3610,1996,30,85,8674,Good,Manual,Rahim Yar Khan,679254
+TR-2071,New Holland,NH 55-56,2018,8,75,3271,Good,Manual,Rahim Yar Khan,1364842
+TR-2072,New Holland,NH 70-56,2022,4,85,1222,Good,Manual,Rahim Yar Khan,2060934
+TR-2073,New Holland,NH 55-56,1999,27,110,6230,Fair,Manual,Multan,1145850
+TR-2074,Ford,Ford 3610,2001,25,55,6374,Fair,Manual,Faisalabad,350000
+TR-2075,Massey Ferguson,MF 375,1998,28,45,9747,Fair,Manual,Rawalpindi,350000
+TR-2076,Ford,Ford 3610,1999,27,85,10757,Excellent,Power Shuttle,Multan,350000
+TR-2077,Ford,Ford 6610,2018,8,50,3573,Fair,Manual,Lahore,675363
+TR-2078,New Holland,NH 480S,1995,31,110,10364,Fair,Manual,Peshawar,1116119
+TR-2079,John Deere,5050D,1995,31,45,12068,Good,Manual,Peshawar,350000
+TR-2080,Massey Ferguson,MF 385,2009,17,55,6309,Excellent,Power Shuttle,Sargodha,723834
+TR-2081,New Holland,NH 640,2014,12,85,5343,Good,Manual,Peshawar,1569440
+TR-2082,John Deere,5303,2013,13,75,3507,Fair,Manual,Rahim Yar Khan,899690
+TR-2083,John Deere,5403,2023,3,55,1406,Good,Manual,Faisalabad,1449390
+TR-2084,Fiat,Fiat 480,2004,22,50,5933,Fair,Power Shuttle,Peshawar,350000
+TR-2085,Massey Ferguson,MF 385,2022,4,85,2323,Good,Manual,Sargodha,2211695
+TR-2086,John Deere,5403,2012,14,95,4498,Fair,Power Shuttle,Peshawar,1145742
+TR-2087,New Holland,NH 55-56,2022,4,95,2405,Excellent,Synchromesh,Sukkur,2542265
+TR-2088,Fiat,Fiat 480,1997,29,65,10143,Good,Power Shuttle,Multan,350000
+TR-2089,Massey Ferguson,MF 350,2005,21,45,6876,Good,Manual,Lahore,350000
+TR-2090,Ford,Ford 6610,2009,17,75,4086,Excellent,Manual,Sukkur,1387391
+TR-2091,New Holland,NH 70-56,2025,1,65,1622,Fair,Manual,Multan,1652311
+TR-2092,John Deere,5403,2021,5,85,2717,Excellent,Synchromesh,Multan,2313005
+TR-2093,John Deere,5075E,2024,2,95,1137,Good,Manual,Rawalpindi,2271581
+TR-2094,New Holland,NH 70-56,2005,21,95,6212,Good,Manual,Peshawar,1172390
+TR-2095,John Deere,5403,2011,15,95,3641,Good,Manual,Sargodha,1361869
+TR-2096,Fiat,Fiat 640,2011,15,85,3543,Excellent,Manual,Rawalpindi,1886872
+TR-2097,Massey Ferguson,MF 260,2000,26,95,10973,Excellent,Manual,Multan,1150064
+TR-2098,Fiat,Fiat 780,1999,27,55,6220,Fair,Manual,Peshawar,365859
+TR-2099,John Deere,5075E,2002,24,110,6335,Good,Manual,Lahore,1705206
+TR-2100,Ford,Ford 6610,1996,30,85,11008,Fair,Power Shuttle,Faisalabad,528891
+TR-2101,Massey Ferguson,MF 350,2010,16,75,3781,Poor,Manual,Faisalabad,694442
+TR-2102,Massey Ferguson,MF 375,2014,12,110,2843,Excellent,Manual,Peshawar,2673541
+TR-2103,New Holland,NH 55-56,2018,8,65,2202,Good,Manual,Sukkur,1127784
+TR-2104,New Holland,NH 55-56,2006,20,75,7054,Good,Manual,Sargodha,606464
+TR-2105,Ford,Ford 4610,2000,26,110,11053,Poor,Power Shuttle,Rahim Yar Khan,798961
+TR-2106,Massey Ferguson,MF 350,1995,31,50,12244,Fair,Manual,Rahim Yar Khan,350000
+TR-2107,Ford,Ford 3610,2025,1,95,651,Good,Manual,Faisalabad,2223062
+TR-2108,New Holland,NH 640,1998,28,50,11978,Fair,Manual,Multan,350000
+TR-2109,New Holland,NH 480S,2011,15,45,5198,Excellent,Synchromesh,Multan,350000
+TR-2110,Massey Ferguson,MF 260,2007,19,45,6313,Poor,Manual,Rawalpindi,350000
+TR-2111,Fiat,Fiat 640,2012,14,110,3981,Poor,Power Shuttle,Peshawar,1303508
+TR-2112,John Deere,5303,1999,27,50,9055,Excellent,Manual,Sargodha,350000
+TR-2113,New Holland,NH 480S,2024,2,85,1984,Good,Manual,Peshawar,2093304
+TR-2114,New Holland,NH 640,2018,8,75,1596,Excellent,Manual,Peshawar,1585523
+TR-2115,Fiat,Fiat 640,2018,8,50,2304,Good,Power Shuttle,Rawalpindi,736126
+TR-2116,Fiat,Fiat 780,2021,5,45,2533,Fair,Manual,Rahim Yar Khan,726925
+TR-2117,Ford,Ford 3610,1997,29,50,11813,Good,Synchromesh,Peshawar,350000
+TR-2118,Ford,Ford 4610,2005,21,85,5147,Excellent,Manual,Faisalabad,1342865
+TR-2119,John Deere,5105,2007,19,50,7411,Good,Manual,Sukkur,350000
+TR-2120,John Deere,5075E,1998,28,75,8223,Poor,Manual,Peshawar,350000
+TR-2121,Massey Ferguson,MF 240,2020,6,65,2957,Good,Power Shuttle,Multan,1421056
+TR-2122,Ford,Ford 3610,2021,5,85,2758,Good,Manual,Peshawar,2012686
+TR-2123,New Holland,NH 480S,2008,18,45,6557,Excellent,Power Shuttle,Faisalabad,350000
+TR-2124,Ford,Ford 4610,2016,10,75,3662,Poor,Synchromesh,Lahore,685200
+TR-2125,New Holland,NH 640,2005,21,50,4179,Fair,Synchromesh,Faisalabad,350000
+TR-2126,Fiat,Fiat 480,2021,5,50,2855,Good,Manual,Lahore,1258475
+TR-2127,Ford,Ford 3610,2004,22,65,7749,Excellent,Manual,Rawalpindi,642568
+TR-2128,Fiat,Fiat 480,2013,13,45,6502,Excellent,Power Shuttle,Rawalpindi,421525
+TR-2129,John Deere,5105,2012,14,45,5604,Excellent,Manual,Rahim Yar Khan,427623
+TR-2130,John Deere,5075E,2000,26,55,10490,Good,Manual,Faisalabad,350000
+TR-2131,Massey Ferguson,MF 350,2021,5,45,2225,Fair,Manual,Faisalabad,767687
+TR-2132,Ford,Ford 3610,2023,3,65,1944,Good,Manual,Lahore,1760856
+TR-2133,Fiat,Fiat 780,2009,17,95,6590,Fair,Manual,Rawalpindi,1114989
+TR-2134,New Holland,NH 480S,2015,11,55,3696,Good,Manual,Lahore,1182078
+TR-2135,John Deere,5403,2024,2,55,809,Fair,Manual,Rawalpindi,1004323
+TR-2136,John Deere,5303,2004,22,50,5653,Fair,Manual,Lahore,350000
+TR-2137,New Holland,NH 55-56,1999,27,50,9144,Excellent,Manual,Rawalpindi,350000
+TR-2138,Fiat,Fiat 480,2020,6,45,2990,Good,Manual,Lahore,856069
+TR-2139,Fiat,Fiat 780,2023,3,55,1365,Good,Manual,Sukkur,1496113
+TR-2140,Ford,Ford 3610,1999,27,110,11560,Excellent,Manual,Rawalpindi,1774806
+TR-2141,Ford,Ford 4610,2004,22,50,7818,Good,Manual,Sargodha,350000
+TR-2142,Massey Ferguson,MF 385,2022,4,65,2618,Good,Manual,Lahore,1114529
+TR-2143,John Deere,5105,1999,27,110,5763,Poor,Manual,Faisalabad,733484
+TR-2144,Ford,Ford 4610,1997,29,50,10490,Good,Power Shuttle,Rahim Yar Khan,350000
+TR-2145,Fiat,Fiat 780,2017,9,85,4482,Fair,Manual,Sargodha,1498349
+TR-2146,New Holland,NH 480S,2000,26,85,9445,Good,Power Shuttle,Sargodha,832592
+TR-2147,Fiat,Fiat 480,1998,28,50,11094,Fair,Manual,Lahore,350000
+TR-2148,John Deere,5403,2012,14,55,4100,Good,Manual,Rahim Yar Khan,407624
+TR-2149,Fiat,Fiat 480,2022,4,95,2419,Fair,Manual,Faisalabad,1632941
+TR-2150,Massey Ferguson,MF 260,2003,23,95,5661,Good,Manual,Sargodha,1274732
+TR-2151,John Deere,5075E,2011,15,55,4083,Good,Manual,Faisalabad,510286
+TR-2152,New Holland,NH 640,2023,3,75,1225,Good,Manual,Rawalpindi,1576958
+TR-2153,Massey Ferguson,MF 350,2007,19,95,5710,Good,Manual,Peshawar,1426682
+TR-2154,John Deere,5050D,2021,5,85,3111,Excellent,Manual,Sukkur,2484716
+TR-2155,New Holland,NH 480S,2009,17,65,3876,Excellent,Manual,Peshawar,1085481
+TR-2156,Massey Ferguson,MF 240,2024,2,55,1578,Excellent,Synchromesh,Peshawar,1565052
+TR-2157,Massey Ferguson,MF 240,2014,12,45,3914,Fair,Manual,Rahim Yar Khan,443650
+TR-2158,John Deere,5050D,2011,15,85,5058,Excellent,Manual,Sukkur,1748167
+TR-2159,Ford,Ford 3610,2007,19,65,6440,Excellent,Manual,Multan,788256
+TR-2160,Massey Ferguson,MF 260,2010,16,65,3303,Fair,Manual,Rawalpindi,635034
+TR-2161,Massey Ferguson,MF 385,2016,10,55,2167,Good,Power Shuttle,Rahim Yar Khan,1003224
+TR-2162,New Holland,NH 70-56,1998,28,65,9301,Good,Manual,Lahore,350000
+TR-2163,Fiat,Fiat 480,1999,27,55,9305,Excellent,Manual,Sukkur,350000
+TR-2164,John Deere,5050D,1999,27,95,10466,Poor,Power Shuttle,Lahore,731703
+TR-2165,John Deere,5105,2003,23,50,4455,Fair,Manual,Faisalabad,350000
+TR-2166,Ford,Ford 4610,2011,15,85,6394,Fair,Manual,Peshawar,1265470
+TR-2167,Ford,Ford 4610,2007,19,75,4338,Good,Synchromesh,Sargodha,1030898
+TR-2168,John Deere,5403,1996,30,50,9315,Fair,Manual,Sukkur,350000
+TR-2169,Ford,Ford 3610,2007,19,85,3964,Excellent,Manual,Multan,1457013
+TR-2170,New Holland,NH 70-56,2016,10,55,3878,Excellent,Manual,Lahore,963000
+TR-2171,John Deere,5303,2015,11,85,5316,Excellent,Manual,Rahim Yar Khan,2005702
+TR-2172,Ford,Ford 6610,2021,5,95,2492,Good,Manual,Sukkur,2230809
+TR-2173,John Deere,5105,2017,9,55,4265,Good,Power Shuttle,Sukkur,975229
+TR-2174,Fiat,Fiat 780,2013,13,50,5969,Good,Manual,Sargodha,687422
+TR-2175,Massey Ferguson,MF 240,1997,29,45,10743,Excellent,Power Shuttle,Sargodha,350000
+TR-2176,John Deere,5050D,2004,22,45,5536,Good,Synchromesh,Rahim Yar Khan,350000
+TR-2177,Massey Ferguson,MF 385,1996,30,110,9567,Fair,Manual,Sargodha,1152028
+TR-2178,Ford,Ford 6610,2007,19,110,4979,Good,Manual,Lahore,1748764
+TR-2179,Massey Ferguson,MF 350,2013,13,85,2893,Fair,Manual,Rahim Yar Khan,1294587
+TR-2180,John Deere,5303,2020,6,45,1326,Excellent,Synchromesh,Peshawar,1132376
+TR-2181,Fiat,Fiat 480,2011,15,55,3770,Fair,Power Shuttle,Rahim Yar Khan,483588
+TR-2182,Ford,Ford 3610,2015,11,65,3298,Good,Manual,Faisalabad,1029791
+TR-2183,John Deere,5075E,2008,18,55,7789,Excellent,Manual,Multan,756409
+TR-2184,Ford,Ford 3610,2025,1,65,1180,Excellent,Manual,Sukkur,1872115
+TR-2185,New Holland,NH 70-56,2006,20,50,8991,Good,Synchromesh,Faisalabad,350000
+TR-2186,Massey Ferguson,MF 240,2015,11,75,4634,Fair,Manual,Multan,1216524
+TR-2187,New Holland,NH 55-56,2006,20,65,7975,Good,Manual,Rahim Yar Khan,985375
+TR-2188,John Deere,5303,2005,21,45,9309,Good,Power Shuttle,Sukkur,350000
+TR-2189,Fiat,Fiat 480,2001,25,55,7250,Fair,Manual,Sargodha,350000
+TR-2190,Ford,Ford 3610,1998,28,50,10384,Good,Manual,Multan,350000
+TR-2191,Massey Ferguson,MF 375,2013,13,45,3992,Good,Manual,Rahim Yar Khan,494630
+TR-2192,Ford,Ford 6610,1995,31,50,12287,Good,Manual,Rahim Yar Khan,350000
+TR-2193,John Deere,5050D,2022,4,75,2335,Excellent,Manual,Faisalabad,1903737
+TR-2194,Ford,Ford 3610,2025,1,95,1768,Good,Synchromesh,Faisalabad,2113551
+TR-2195,Massey Ferguson,MF 385,2018,8,55,2223,Good,Manual,Sargodha,1244728
+TR-2196,John Deere,5075E,2023,3,85,1992,Poor,Manual,Peshawar,1231159
+TR-2197,Ford,Ford 4610,1997,29,55,9729,Good,Manual,Rawalpindi,350000
+TR-2198,Fiat,Fiat 780,2007,19,110,7307,Good,Manual,Lahore,1850961
+TR-2199,John Deere,5403,2009,17,75,3685,Good,Manual,Rawalpindi,1329667
+TR-2200,John Deere,5303,1996,30,55,6385,Fair,Power Shuttle,Rawalpindi,350000
+TR-2201,Fiat,Fiat 780,2005,21,110,5548,Fair,Power Shuttle,Sukkur,1402760
+TR-2202,New Holland,NH 55-56,1998,28,85,9620,Good,Manual,Peshawar,512220
+TR-2203,Massey Ferguson,MF 375,2013,13,65,5152,Fair,Manual,Sukkur,755975
+TR-2204,New Holland,NH 70-56,2023,3,50,2400,Good,Manual,Sargodha,1171489
+TR-2205,Ford,Ford 6610,2011,15,85,6541,Good,Synchromesh,Sukkur,1184676
+TR-2206,Fiat,Fiat 780,1997,29,45,10624,Excellent,Manual,Multan,350000
+TR-2207,New Holland,NH 640,2022,4,75,2262,Good,Power Shuttle,Sargodha,1781059
+TR-2208,John Deere,5075E,2012,14,65,5180,Excellent,Manual,Sargodha,1206816
+TR-2209,Ford,Ford 3610,2002,24,45,8502,Fair,Synchromesh,Rahim Yar Khan,350000
+TR-2210,Ford,Ford 4610,2016,10,45,5271,Good,Power Shuttle,Rahim Yar Khan,652001
+TR-2211,New Holland,NH 640,2019,7,75,2917,Poor,Power Shuttle,Rahim Yar Khan,960031
+TR-2212,New Holland,NH 70-56,2018,8,65,2962,Good,Manual,Lahore,1236767
+TR-2213,Fiat,Fiat 640,2020,6,95,1824,Good,Manual,Multan,2241040
+TR-2214,Massey Ferguson,MF 385,2013,13,45,4291,Good,Manual,Multan,387217
+TR-2215,New Holland,NH 480S,1999,27,45,9299,Excellent,Power Shuttle,Rahim Yar Khan,350000
+TR-2216,New Holland,NH 55-56,2001,25,65,5948,Good,Manual,Rawalpindi,350000
+TR-2217,John Deere,5050D,2015,11,55,2082,Excellent,Synchromesh,Lahore,730411
+TR-2218,Ford,Ford 3610,2002,24,45,9231,Good,Power Shuttle,Rawalpindi,350000
+TR-2219,Massey Ferguson,MF 260,2022,4,50,1782,Good,Manual,Faisalabad,1046354
+TR-2220,John Deere,5105,1999,27,65,8072,Fair,Power Shuttle,Multan,350000
+TR-2221,Fiat,Fiat 780,2011,15,45,7183,Excellent,Manual,Multan,350000
+TR-2222,Fiat,Fiat 480,1999,27,75,5244,Excellent,Manual,Rawalpindi,846486
+TR-2223,New Holland,NH 70-56,1998,28,85,6615,Good,Manual,Lahore,539572
+TR-2224,New Holland,NH 640,2016,10,50,3536,Fair,Manual,Multan,716713
+TR-2225,Fiat,Fiat 640,2013,13,110,6627,Fair,Power Shuttle,Rawalpindi,1706595
+TR-2226,New Holland,NH 480S,2025,1,110,815,Good,Manual,Sargodha,2474106
+TR-2227,Massey Ferguson,MF 240,2021,5,85,2553,Good,Manual,Sargodha,1880599
+TR-2228,New Holland,NH 480S,2015,11,110,5204,Excellent,Manual,Sukkur,3089998
+TR-2229,Ford,Ford 4610,1996,30,85,7807,Poor,Power Shuttle,Lahore,501784
+TR-2230,New Holland,NH 55-56,2005,21,45,4437,Good,Manual,Rawalpindi,350000
+TR-2231,John Deere,5105,2016,10,50,4143,Good,Power Shuttle,Sukkur,845360
+TR-2232,Massey Ferguson,MF 260,2007,19,50,7296,Good,Manual,Sargodha,350000
+TR-2233,John Deere,5075E,2009,17,55,5759,Excellent,Manual,Lahore,381501
+TR-2234,John Deere,5403,2006,20,85,4382,Poor,Manual,Peshawar,689504
+TR-2235,Ford,Ford 6610,2016,10,50,4750,Excellent,Manual,Sukkur,973797
+TR-2236,Massey Ferguson,MF 260,2015,11,55,2746,Good,Power Shuttle,Peshawar,960509
+TR-2237,Massey Ferguson,MF 350,2016,10,65,3671,Excellent,Manual,Rahim Yar Khan,1492455
+TR-2238,Massey Ferguson,MF 350,2005,21,55,4137,Fair,Power Shuttle,Lahore,353726
+TR-2239,Massey Ferguson,MF 385,2001,25,75,8946,Fair,Manual,Faisalabad,350000
+TR-2240,Massey Ferguson,MF 260,2022,4,95,1826,Good,Manual,Rahim Yar Khan,2158470
+TR-2241,Ford,Ford 6610,1999,27,45,5553,Good,Synchromesh,Sukkur,350000
+TR-2242,New Holland,NH 640,2011,15,65,6013,Fair,Power Shuttle,Rawalpindi,741038
+TR-2243,John Deere,5050D,2018,8,95,3168,Excellent,Manual,Rahim Yar Khan,2393755
+TR-2244,Massey Ferguson,MF 260,2014,12,95,3452,Good,Manual,Rahim Yar Khan,1832603
+TR-2245,New Holland,NH 55-56,2003,23,65,8259,Excellent,Manual,Sukkur,615591
+TR-2246,New Holland,NH 480S,2008,18,75,6805,Poor,Manual,Rawalpindi,400914
+TR-2247,John Deere,5050D,2020,6,55,2903,Good,Power Shuttle,Rawalpindi,1234688
