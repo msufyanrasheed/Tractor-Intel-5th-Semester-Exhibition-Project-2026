@@ -212,3 +212,25 @@ Project Domain: Artificial Intelligence, Machine Learning, Data Science, and Web
   <br>
   University of Narowal | Computer Science
 </p>
+
+📸 Project Screenshots
+
+1. Home Page
+
+"Home Page" (Screenshots/home.png)
+
+2. Tractor Price Prediction
+
+"Price Prediction" (Screenshots/price_prediction.png)
+
+3. Tractor Recommendations
+
+"Recommendations" (Screenshots/recommendations.png)
+
+4. Tractor Comparison
+
+"Tractor Comparison" (Screenshots/tractor_comparison.png)
+
+5. Analytics Dashboard
+
+"Analytics Dashboard" (Screenshots/analytics.png)
